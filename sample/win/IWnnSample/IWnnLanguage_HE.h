@@ -1,0 +1,97 @@
+/**
+ * @file IWnnLanguage_HE.h
+ */
+#ifndef _IWNNLANGUAGE_HE_H_
+#define _IWNNLANGUAGE_HE_H_
+
+#if _MSC_VER > 1000
+#pragma once
+#endif // _MSC_VER > 1000
+
+#include "IWnnLanguage.h"
+
+
+/**
+ * @brief ヘブライ語 Fullキーボードクラス
+ */
+class CIWnnLanguage_HE : public CIWnnLanguage
+{
+public:
+	static      BOOL    m_ToggleSetting;
+
+	static char m_szFont[FONTNAMELEN];
+
+	CIWnnLanguage_HE();
+
+	virtual ~CIWnnLanguage_HE();
+
+	/**
+	 * @brief 辞書ロード処理
+	 */
+	virtual void LoadDic(WFC_UINT8 *pWfcClass, CHARFORMAT &charFormat);
+
+	/**
+	 * @brief ビットマップリソース読み込み処理
+	 */
+	virtual void LoadBitmap();
+
+	/**
+	 * @brief 背景画像設定処理
+	 */
+	virtual void SetBitmap(BOOL isShift, BOOL isAlt, CStatic* pStBitmap);
+
+	/**
+	 * @brief CHARFORMAT構築処理
+	 */
+	virtual void BuildCharFormat(CHARFORMAT& charFormat);
+
+protected:
+	/**
+	 * @brief インデックス => 制御キーコード変換処理
+	 */
+	virtual int _IndexToKeycode(int index) {
+		switch(index) {
+			case 39:
+				index = IDX_DELKEY;
+				break;
+		}
+		return index;
+	}
+
+	virtual BOOL _IsToggleON();
+
+	virtual void _MiscKey(WFC_UINT8* pWfcClass,
+				CStatic*   pStBitmap,
+				BOOL&      isShift,
+				BOOL&      isAlt,
+				int&       yomiIndex,
+				CRichEditCtrl* pCandEdit,
+				CString&   fixedString,
+				CString&   selectingString,
+				CString&   convertedString,
+				CString&   yomiFixedString,
+				CString&   yomiUnspecifiedString,
+				int&       selectingStringLength,
+				int&       selectingYomiLength,
+				int&       processMode);
+
+	virtual WCHAR _CharacterKey(WFC_UINT8* pWfcClass,
+				CStatic*   pStBitmap,
+				BOOL&      isShift,
+				BOOL&      isAlt,
+				int&       yomiIndex,
+				CRichEditCtrl* pCandEdit,
+				CString&   fixedString,
+				CString&   selectingString,
+				CString&   convertedString,
+				CString&   yomiFixedString,
+				CString&   yomiUnspecifiedString,
+				int&       selectingStringLength,
+				int&       selectingYomiLength,
+				int&       processMode);
+private:
+
+};
+
+
+#endif /* _IWNNLANGUAGE_HE_H_ */

@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+Debug/
+Release/
+*.pdb
+*.ilk
+*.exe
+*.obj
+*.sbr
+*.bsc
+*.log
+*.recipe
+*.idb
+*.VC.db
+*.ipch
+*.tlog
+
+# Build artifacts
+bin/
+obj/
+*.a
+*.o
+*.so
+*.dylib
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*_bak.*

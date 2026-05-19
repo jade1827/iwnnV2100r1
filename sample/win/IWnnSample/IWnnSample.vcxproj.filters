@@ -1,0 +1,1177 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{9a059a20-edc1-4a7b-9e2b-eb3606e55d30}</UniqueIdentifier>
+      <Extensions>cpp;c;cxx;rc;def;r;odl;idl;hpj;bat</Extensions>
+    </Filter>
+    <Filter Include="Source Files\engine">
+      <UniqueIdentifier>{b8903951-acde-4b25-b83c-14b7c4c10b93}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\extension">
+      <UniqueIdentifier>{dd1dfed2-01f6-436b-99e0-7e3ea3bf98e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\wfc">
+      <UniqueIdentifier>{76d089b1-6692-46e9-bcd8-c4baf0fcd135}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{ab26425a-d442-4bf4-94e3-6339b6f6164f}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{a0a4da88-3411-439f-a6a8-588f6e289fff}</UniqueIdentifier>
+      <Extensions>ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="FontSet.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnDirectInputDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage__ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_AR.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_BG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_BN.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_CN.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_CN_Code.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_CN_Code_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_CN_M_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_CN_S_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_CN_Stroke_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_CN_Wubi.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_CS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_DA.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_DE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_EN.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_EN_IN.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_EN_ME.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_ES.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_ES_MX.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_ET.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_FI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_FR.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_FR_CA.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_GD.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_GD_Stroke_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_GR.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HK.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HK_M_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HK_S_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HK_Stroke_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HKB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HKB_M_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HKB_S_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HKCG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HKCG_FQ.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HR.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_HU.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_ID.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_IT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_JP.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_JP_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_KO.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_KO_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_KO_initial.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_LT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_LV.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_MS.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_NL.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_NL_BE.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_NO.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_PL.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_PT.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_RO.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_RU.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_S_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_SK.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_SR.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_SL.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_SV.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TA.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TH.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TR.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TW.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TW_M_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TW_S_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TWB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TWB_M_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TWB_S_ten.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TWCG.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_TWCG_FQ.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_UK.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnLanguage_VI.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnSample.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnSampleDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnSampleToggleMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnSituationSetDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="IWnnToggleSetDlg.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="StdAfx.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\mmapi.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ncapi.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ncconv.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndapi.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndbdic.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndcommon.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndcorr.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndfdic.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndldic.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndpdic.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndrdic.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndsdic.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\ndtdic.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\neapi.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\necode.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\nehomo.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\nfapi.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\nj_fio.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\nj_regexp.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\nj_str.c">
+      <Filter>Source Files\engine</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_aipgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_cmpdg.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_fzkgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_giji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_hrlgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_nmcgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_nmfgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_nmscgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_nmscgiji_ZH.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_pcpgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_ctrlconvg.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_fepgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_predg.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_rmngiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\giji\ex_smpgiji.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\extension\filter\ex_filter.c">
+      <Filter>Source Files\extension</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_common.c">
+      <Filter>Source Files\wfc</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_conv.c">
+      <Filter>Source Files\wfc</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_dic.c">
+      <Filter>Source Files\wfc</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_morpho.c">
+      <Filter>Source Files\wfc</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_search.c">
+      <Filter>Source Files\wfc</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_string.c">
+      <Filter>Source Files\wfc</Filter>
+    </ClCompile>
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_sys.c">
+      <Filter>Source Files\wfc</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="IWnnLanguage_DA.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_FI.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="build_option.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FontSet.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnDirectInputDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage__ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_AR.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_BN.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_CN.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_CN_Code.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_CN_Code_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_CN_M_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_CN_S_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_CN_Stroke_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_CN_Wubi.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_CS.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_DE.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_EN.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_EN_IN.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_EN_ME.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_ES.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_ET.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_FR.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_GD.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_GD_Stroke_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_GR.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_HE.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_HI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_HK_Stroke_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_HKCG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_HKCG_FQ.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_HU.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_ID.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_IT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_JP.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_JP_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_KO.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_KO_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_KO_initial.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_LT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_LV.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_NL.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_NL_BE.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_NO.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_PL.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_PT.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_RU.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_S_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_SV.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_SL.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TA.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TR.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TW.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TW_M_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TW_S_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TWB.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TWB_M_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TWB_S_ten.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TWCG.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_TWCG_FQ.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnLanguage_VI.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnSample.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnSampleDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnSampleToggleMgr.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnSituationSetDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="IWnnToggleSetDlg.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="romkan.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="StdAfx.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="IWnnSample.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bmp\background_10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_10A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_10S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_10_STROKE.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_10_STROKEA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_10_STROKES.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_10A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_10S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_full.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_fullA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_CN_fullS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_full.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_fullA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_fullS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_JP_10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_JP_10A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_JP_10S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_JP_full.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_JP_fullA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_JP_fullS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_KO_10.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_KO_10A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_KO_10S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_KO_full.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_KO_fullA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_KO_fullS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_RU_full.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_RU_fullA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\background_RU_fullS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\bitmap11.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\bitmap33.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\bitmap34.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\bitmap35.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\bitmap37.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo1_CN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo1_CN_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo1_CN_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo1_JP.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo1_JP_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo1_JP_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_AR.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_AR_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_AR_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BG.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BG_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BG_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BN_INSCRIPT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BN_INSCRIPT_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BN_INSCRIPT_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BN_QWERTY.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BN_QWERTY_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_BN_QWERTY_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CN2.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CN2_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CN2_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CN3.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CN_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CN_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CS_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_CS_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_DA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_DA_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_DA_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_DE.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_DE_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_DE_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_EN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_EN_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_EN_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ES.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ES_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ES_MX.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ES_MX_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ES_MX_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ES_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ET.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ET_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ET_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FI.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FI_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FI_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FR.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FR_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FR_CA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FR_CA_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FR_CA_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_FR_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_GR.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_GR_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_GR_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HE.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HE_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HE_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HI.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HI_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HI_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HKCG.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HR.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HR_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HR_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HU.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HU_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_HU_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ID.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ID_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_ID_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_IT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_IT_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_IT_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_JP.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_JP_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_JP_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_KO.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_KO_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_KO_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_KO_ten.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_KO_ten_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_KO_ten_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_LT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_LT_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_LT_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_LV.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_LV_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_LV_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SL.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SL_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SL_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_MS.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_MS_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_MS_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NL.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NL_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NL_BE.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NL_BE_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NL_BE_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NL_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NO.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NO_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_NO_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_PL.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_PL_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_PL_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_PT.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_PT_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_PT_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_RO.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_RO_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_RO_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_RU.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_RU_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_RU_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SK.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SK_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SK_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SR_CYRILLIC.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SR_CYRILLIC_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SR_CYRILLIC_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SR_LATIN.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SR_LATIN_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SR_LATIN_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SV.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SV_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_SV_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TA.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TA_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TA_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TH.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TH_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TH_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TR.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TR_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TR_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_TWCG.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_UK.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_UK_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_UK_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_VI.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_VI_A.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="bmp\Demo2_VI_S.bmp">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\IWnnSample.ico">
+      <Filter>Resource Files</Filter>
+    </None>
+    <None Include="res\IWnnSample.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+</Project>

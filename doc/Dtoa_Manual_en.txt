@@ -1,0 +1,255 @@
+-------------------------------------------------------------------------------
+                                                                 [CONFIDENTIAL]
+                    "Customized dictionary creation tool manual"
+
+     (C) Copyright OMRON DIGITAL Co., Ltd. 2008-2026 All Rights Reserved.
+-------------------------------------------------------------------------------
+
+    Contents
+        1. Introduction
+        2. File constitution
+        3. Program
+        4. Control Files
+        5. Text Dictionary File
+        6. Error message
+
+
+1. Introduction
+    This book describes the "Customized Dictionary Creation Tool".
+
+    "Customized Dictionary Creation Tool" creates one of three types of
+    compressed customized dictionary binary files and one type of uncompressed
+    customized dictionary binary file from a text dictionary file with
+    SJIS or UTF16.
+
+    Compressed customized dictionary binary file for exact match search
+    is a dictionary that can be used for dictionary lookup and Kana-to-Kanji
+    conversion.
+
+    Compressed customized dictionary binary file for forward match search
+    is a dictionary that can be used for dictionary lookup and Kana-to-Kanji
+    conversion, and prediction.
+
+    Compressed customized dictionary binary file for reverse exact match search
+    is a dictionary that can perform forward and reverse forward matches,
+    and is a dictionary that can be used for dictionary lookup,
+    Kana-to-Kanji conversion, prediction, and reverse lookup conversion.
+
+    Uncompressed customized dictionary binary file is a dictionary that can
+    be used for dictionary lookup, Kana-to-Kanji conversion, prediction, and
+    Link prediction.
+
+
+2. File constitution
+    This tool consists of the following.
+
+    document
+        doc/
+          Dtoa_Manual.txt   Customized dictionary creation tool manual
+                            (This manual)
+
+    program
+        tool/dtoa/
+          dtoa.exe          Customized dictionary creation tool
+          conf              control file
+
+
+3. Program
+    You can specify a control file as an argument to this tool.
+      Command entry
+      $ dtoa [control file name]
+
+    If you do not specify a control file name as an argument, create a
+    customized dictionary according to the control file (conf file)
+    in the current directory.
+      Command entry
+      $ dtoa
+
+    About errors during dictionary creation
+      If the input file specified in the control file (text dictionary file)
+      is incorrect, the input file name and line number are displayed.
+      Also, the maximum number of errors to display can be specified on the
+      MAX_ERROR keyword in the control file.
+
+
+4. Control Files
+    o Content
+      The control file must be written in ASCII characters.
+
+        Format
+            Keyword=item
+            Keyword=item;item;item
+
+        Keywords and items that can be specified
+            Keywords   Item
+            RULEDIC    Rule Dictionary Binary File Name
+            ENCODE     encoding (SJIS or UTF16 fixed)
+            MAX_ERROR  Maximum number of error displays
+            DIC        Specify the input file (text dictionary file) name,
+                       output file (dictionary binary file) name and
+                       dictionary type in that order, separated by ";".
+
+        The file name cannot contain spaces or "=".
+        Specify a kind of the dictionary to create as Dictionary Type.
+
+        Dictionary Type
+            Compressed customized dictionary for exact match search
+                "00000003"
+            Compressed customized dictionary for forward match search
+                "00000003;-f"
+            Compressed customized dictionary for reverse exact match search
+                "00000003;-a"
+            Uncompressed customized dictionary
+                "00020002"
+
+    o Comments
+      Lines with ";" at the beginning of the line are considered comment lines.
+
+    o Example of description of control file (conf file)
+      Create following dictionaries by the following examples:
+
+        Create an output file "dic1.a" (compressed customized dictionary binary
+        file for exact match search) from the input file "dic1.ux"
+        (text dictionary file) in the current directory.
+
+        Create an output file "dic2.a" (compressed customized dictionary binary
+        file for forward match search) from the input file "dic2.ux"
+        (text dictionary file) in the current directory. 
+
+        Create an output file "dic3.a" (compressed customized dictionary binary
+        file for reverse exact match search) from the input file "dic3.ux"
+        (text dictionary file) in the current directory. 
+
+        Create an output file "dic4.a" (uncompressed customized dictionary
+        binary file) from the input file "dic4.ux" (text dictionary file) in
+        the current directory.
+
+      ;
+      ; Config File
+      ;
+      RULEDIC=../../src/dic/njcon.a
+      ENCODE=SJIS
+      MAX_ERROR=100
+      ;
+      ; exact search compress dictionary
+      DIC=dic1.ux;dic1.a;00000003
+      ; prefix search compress dictionary
+      DIC=dic2.ux;dic2.a;00000003;-f
+      ; reverse search compress dictionary
+      DIC=dic3.ux;dic3.a;00000003;-a
+      ; relation search uncompress dictionary
+      DIC=dic4.ux;dic4.a;00020002
+
+
+5. Text dictionary file
+    Describes the input file specified in the control file.
+
+    o The encoding is SJIS or UTF16 fixed.
+      Specify SJIS or UTF16 for the encoding keyword (ENCODE) of the control file.
+
+    o Sequence code of the input file (text dictionary file)
+      If you are writing a sequence code (such as "\n", "\t", etc.),
+      write a three-digit number in octal followed by '\'.
+
+      [Example] \040 is interpreted as a space character.
+        "あ\040い" -> The dictionary is created as "あ い".
+
+    o How to describe an input file (text dictionary file)
+      Basic Format
+        [Reading] [String] [Part of Speech Group Name] [Frequency] [Connection Flags]
+
+      Each item should be separated by a tab.
+      Lines with ";" at the beginning of the line are considered comment lines.
+
+      The maximum read string length is NJ_MAX_LEN bytes and
+      the maximum candidate string length is NJ_MAX_RESULT_LEN bytes.
+      For more information, see nj_lib.h.
+
+      For part-of-speech group names, please specify one of the following:
+      "名詞"(noun), "人名"(person name), "地名"(place name), or "記号"(symbol).
+
+      Specify the frequency as 0 - 63.
+
+      Also, if you want to learn relationships between consecutive words,
+      set the connection flag to 1. If learning relationships is not required,
+      set the connection flag to 0.
+
+      Example of Relational Learning)
+          おむろん      オムロン        名詞    0       0
+          そふと        ソフト          名詞    0       1
+          うぇあ        ウェア          名詞    0       1
+
+      The relation of 3 words,「オムロン」「ソフト」「ウェア」is learned.
+
+      Note:
+        When creating a compressed customization dictionary binary file,
+        the connection flag is ignored.
+
+        Compressed customization dictionary input file format
+          [Reading] [String] [Part of Speech Group Name] [Frequency] [Connection Flags (disabled)]
+
+        Uncompressed customization dictionary input file format
+          [Reading] [String] [Part of Speech Group Name] [Frequency] [Connection Flags]
+
+
+6. Error message
+    You may receive an error message similar to the following:
+
+        Usage : dtoa [conf_file]
+            Two or more options were specified at the command line
+        Open Error : xxxxxxxx
+            Failed to open xxxxxxxx file
+        Write Error : xxxxxxxx
+            Failed to write xxxxxxxx file
+        Close Error : xxxxxxxx
+            Failed to close xxxxxxxx file
+        Read Error : xxxxxxxx
+            Failed to read xxxxxxxx file
+        Too Many Error Detected
+            more than MAX_ERROR errors detected
+        Dictionary xxxxxxxx dictionary type mismatching
+            an incorrect dictionary type was specified for the control file
+        Dtoa memory allocate error
+            Memory allocation failed when reading the control file
+        Illegal keyword at xxxx line yyyy
+            the control file specified an incorrect keyword on the yyyy line
+        Keyword duplicated at xxxx line yyyy
+            there is a duplicate keyword on the yyyy line in the control file
+        Keyword error zzzz in xxxx
+            an incorrect keyword zzzz was specified in the control file
+        Format Error : xxxx: Data not found
+            an empty text dictionary was specified
+        Format Error : xxxx: (yyyyyy) Illegal hinsi
+            an incorrect part of speech was specified
+        Format Error : xxxx: (yyyyyy) Connect flg wrong
+            an incorrect value was specified for the connection flag
+        Format Error : xxxx: (yyyyyy) Field num wrong
+            an invalid word was specified
+        Format Error : xxxx: (yyyyyy) Hindo over
+            an incorrect frequency was specified
+        Format Error : xxxx: (yyyyyy) Kouho length over
+            a word was specified that exceeds the maximum candidate string
+            length
+        Format Error : xxxx: (yyyyyy) Kouho Illegal string
+            an illegal candidate character was specified
+        Format Error : xxxx: (yyyyyy) Yomi length over
+            a word was specified that exceeds the maximum read string length
+        Format Error : xxxx: (yyyyyy) Yomi Illegal string
+            an illegal reading character was specified
+        Basic dictionary memory allocate error
+            Memory allocation failed when creating a compressed dictionary
+        Basic dictionary create error
+            an error occurred in the compressed dictionary creation process
+        Learn dictionarymemory allocate error
+            Memory allocation failed when creating an uncompressed dictionary
+        Learn dictionary create error
+            an error occurred in the uncompressed dictionary creation process
+        Internal Error : Hinsi index
+            an error occurred during part-of-speech index conversion from
+            part-of-speech name
+        Internal Error : Yomi index
+            an error occurred when converting a read index from a read string
+        No word data to write
+            the text dictionary does not contain good data
+
+-------------------------------------------------------------------------------

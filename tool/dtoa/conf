@@ -1,0 +1,18 @@
+;
+; Config File
+;
+RULEDIC=../../src/dic/njcon.a
+ENCODE=UTF16
+MAX_ERROR=100
+;
+;正引き完全一致圧縮カスタマイズ辞書 設定例
+DIC=dic1.ux;dic1.a;00000003
+;
+;正引き前方一致圧縮カスタマイズ辞書 設定例
+DIC=dic1.ux;dic1_f.a;00000003;-f
+;
+;逆引き完全一致圧縮カスタマイズ辞書 設定例
+DIC=dic1.ux;dic1_a.a;00000003;-a
+;
+;非圧縮カスタマイズ辞書 設定例
+DIC=dic2.ux;dic2.a;00020002

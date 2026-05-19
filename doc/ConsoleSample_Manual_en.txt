@@ -1,0 +1,96 @@
+-------------------------------------------------------------------------------
+                                                                 [CONFIDENTIAL]
+                 [iWnn Sample Program Manual -ConsoleSample-]
+
+       (C) Copyright OMRON DIGITAL Co., Ltd. 2017-2026 All Rights Reserved.
+-------------------------------------------------------------------------------
+
+    Contents
+        1.Introduction
+        2.How to compile of sample programs
+        3.How to use of sample programs
+
+
+1.Introduction
+
+  This book explains how to make and how to use iWnn sample program(ConsoleSample).
+
+2.How to compile of sample programs
+
+  This chapter explains how to make iWnn sample program(ConsoleSample).
+
+  Sample program is created by executing the Makefile in [sample\linux\ConsoleSample]
+  directory.
+
+3.How to use of sample programs
+
+  This book explains how to use iWnn sample program(ConsoleSample).
+
+  1. Overview
+
+     iWnn Sample Program is tool to obtain prediction candidates from the
+     reading character string specified in the input file.
+
+  2. How to use
+
+     Command line
+       > ConsoleSample [Proc Mode] [Input File] [Output File] [Conffile Path]
+         [1] Proc Mode   0 - Default prediction
+                         1 - Chinese (Pinyin) (Full Key)
+                         2 - Chinese (Pinyin) (9Key Single Pinyin)
+                         3 - Chinese (Stroke)
+                         4 - Chinese (Bopomofo)
+                         5 - Chinese (Cangjie) (Full Input)
+                         6 - Chinese (Cangjie) (Quick Input)
+                         7 - Chinese (Jyutping)
+                         8 - Chinese (Wubi)
+                         9 - Korean  (Initial Input)
+                        11 - Chinese (Pinyin) (Full Key) (Initial Input OFF)
+                        12 - Chinese (Bopomofo) (Initial Input OFF)
+                        13 - Chinese (Jyutping) (Initial Input OFF)
+                        21 - Chinese (Pinyin) (Full Key) (Fuzzy pinyin ON)
+                        22 - Chinese (Pinyin) (Full Key) (Initial Input OFF) (Fuzzy pinyin ON)
+                       100 - Default            relation mode
+                       101 - Chinese (Pinyin)   relation mode
+                       102 - Chinese (Bopomofo) relation mode
+                       103 - Chinese (Jyutping) relation mode
+                       104 - Chinese (Wubi)     relation mode
+                       105 - Korean  (Initial Input) relation mode
+                       201 - Default conversion
+                       203 - Word addition
+         [2] Input File
+         [3] Output File
+         [4] Conffile Path
+
+     o Proc Mode
+       - Pinyin mode (1,2,11,101) is fuzzy pinyin OFF.
+       - In pinyin full key mode, you can use tone number (from 0 to 4).
+       - In bopomofo mode, you can use tone symbols ("˙", "¯", "ˊ", "ˇ", "ˋ").
+       - Jyutping mode is fuzzy pinyin OFF.
+       - In jyutping mode, you can use tone number (from 0 to 6).
+
+     o Input File
+       Character code is UTF-8, line feed code is LF, please use the following format.
+         [input string]\t[expected result]
+         (\t:TAB Separation)
+
+       * Proc Mode 100～105
+       [input string]\t[connection source string]\t[next word string]
+
+     o Output File
+       It is output in the following format.
+       - Proc Mode 0～201
+         [input string]\t[expected result]\t[detection position of expected result]\t[number of candidates]
+         \t[candidate string]\t ・・・
+         (\t:TAB Separation)
+         If there is no acquisition candidate, "-1" is output.
+
+       - Proc Mode 203
+         [input string]\t[expected result]\t[word registration result]
+         (\t:TAB Separation)
+         If word registration is possible, "add word success." is output.
+
+     o Conffile Path
+       Please describe the conffile path.
+
+-------------------------------------------------------------------------------

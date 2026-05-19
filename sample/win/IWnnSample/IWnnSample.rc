@@ -1,0 +1,1248 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 日本語 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+#ifdef _WIN32
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+#pragma code_page(932)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 17, 1\r\n"
+    "#pragma code_page(932)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\IWnnSample.rc2""  // Microsoft Visual C++ 以外のツールで編集されたリソース\r\n"
+    "#include ""l.jpn\\afxres.rc""          // 標準のコンポーネント\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON                    "res\\IWnnSample.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_ABOUTBOX DIALOG  0, 0, 235, 55
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "IWnnSampleのﾊﾞｰｼﾞｮﾝ情報"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "IWnnSample Version 1.0",IDC_STATIC,40,10,119,8,SS_NOPREFIX
+    LTEXT           "Copyright (C) 2008",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "OK",IDOK,178,7,50,14,WS_GROUP
+END
+
+IDD_IWNNSAMPLE_DIALOG DIALOGEX 0, 0, 443, 438
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_APPWINDOW
+CAPTION "Sample"
+MENU IDR_MENU1
+FONT 9, "ＭＳ Ｐゴシック", 0, 0, 0x1
+BEGIN
+    CONTROL         192,IDC_BACK_FULL,"Static",SS_BITMAP | SS_CENTERIMAGE | SS_REALSIZEIMAGE | WS_GROUP,4,0,429,431
+    EDITTEXT        IDC_COORDINATES,380,9,44,16,ES_AUTOHSCROLL | ES_READONLY,WS_EX_TRANSPARENT
+    CONTROL         "",IDC_EDITAREA,"RichEdit20W",WS_BORDER | WS_TABSTOP | 0x44,23,48,176,152
+    CONTROL         "",IDC_CANDAREA,"RichEdit20W",WS_BORDER | WS_TABSTOP | 0x44,23,218,176,116
+    CTEXT           "予測モード",IDC_STATICMODE,33,201,37,9,SS_CENTERIMAGE
+    CTEXT           "変換",IDC_SOFT_LT,35,369,50,14,SS_CENTERIMAGE,WS_EX_TRANSPARENT
+    CTEXT           "言語",IDC_SOFT_LB,35,387,50,14,SS_CENTERIMAGE
+    CTEXT           "Static",IDC_SOFT_RT,136,369,50,14,SS_CENTERIMAGE
+    CTEXT           "static",IDC_SOFT_RB,136,387,50,14,SS_CENTERIMAGE
+    CONTROL         "",IDC_RICHEDIT_EXTRA,"RichEdit20W",WS_BORDER | WS_TABSTOP | 0x880,22,339,178,19
+    LTEXT           "(読み)",IDC_STATIC_CNYOMI,88,202,109,13
+    LTEXT           "Static",IDC_STATIC_LANG,236,10,137,14,SS_CENTERIMAGE,WS_EX_TRANSPARENT
+END
+
+IDD_FONT_SET DIALOG  0, 0, 187, 112
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Font Setting"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    LTEXT           "Language(&L):",IDC_STATIC,7,10,41,11
+    COMBOBOX        IDC_CMB_SELECT_LANG,50,7,78,96,CBS_DROPDOWNLIST | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Font(&F):",IDC_STATIC,7,28,43,8
+    LISTBOX         IDC_LIST_FONTS,7,40,121,63,LBS_SORT | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    DEFPUSHBUTTON   "OK",IDOK,136,7,44,14
+    PUSHBUTTON      "Cancel",IDCANCEL,136,26,44,14
+END
+
+IDD_TOGGLE_SET DIALOGEX 0, 0, 187, 563
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Toggle Setting"
+FONT 9, "ＭＳ Ｐゴシック", 0, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,130,7,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,130,24,50,14
+    CONTROL         "すべてON",IDC_RADIO_ALL_ON,"Button",BS_AUTORADIOBUTTON | WS_GROUP,15,15,48,11
+    CONTROL         "すべてOFF",IDC_RADIO_ALL_OFF,"Button",BS_AUTORADIOBUTTON,15,26,48,11
+    CONTROL         "個別に設定",IDC_RADIO_INDIVIDUAL,"Button",BS_AUTORADIOBUTTON,15,37,48,11
+    COMBOBOX        IDC_COMBO_FR,93,56,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Francais",IDC_STATIC_FR,28,58,61,11
+    COMBOBOX        IDC_COMBO_DE,93,69,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Deutsch",IDC_STATIC_DE,28,71,61,11
+    COMBOBOX        IDC_COMBO_ES,93,82,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Espanol",IDC_STATIC_ES,28,84,61,11
+    COMBOBOX        IDC_COMBO_PT,93,95,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Portugues",IDC_STATIC_PT,28,97,61,11
+    COMBOBOX        IDC_COMBO_IT,93,108,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Italiano",IDC_STATIC_IT,28,110,61,11
+    LTEXT           "Netherlandic",IDC_STATIC_NL,28,123,61,11
+    COMBOBOX        IDC_COMBO_NL,93,121,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Czech",IDC_STATIC_CS,28,135,61,11
+    COMBOBOX        IDC_COMBO_CS,93,134,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_PL,93,148,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_SV,93,162,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_NO,93,175,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Polish",IDC_STATIC_PL,28,150,61,11
+    LTEXT           "Swedish",IDC_STATIC_SV,28,163,61,11
+    LTEXT           "Norwegian",IDC_STATIC_NO,28,177,61,11
+    LTEXT           "FrancaisCanada",IDC_STATIC_FR_CA,28,192,61,11
+    COMBOBOX        IDC_COMBO_FR_CA,93,189,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_DA,93,203,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_FI,93,217,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Danish",IDC_STATIC_DA,28,206,61,11
+    LTEXT           "Finnish",IDC_STATIC_FI,28,220,61,11
+    COMBOBOX        IDC_COMBO_TR,93,231,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Turkish",IDC_STATIC_TR,28,233,61,11
+    COMBOBOX        IDC_COMBO_HU,93,245,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Hungarian",IDC_STATIC_HU,28,247,61,11
+    COMBOBOX        IDC_COMBO_AR,93,259,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Arabic",IDC_STATIC_AR,28,261,61,11
+    COMBOBOX        IDC_COMBO_HE,93,273,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Hebrew",IDC_STATIC_VI,28,275,61,11
+    COMBOBOX        IDC_COMBO_VI,93,287,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Vietnamese",IDC_STATIC_HE,28,289,61,11
+    COMBOBOX        IDC_COMBO_TH,93,301,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Thai",IDC_STATIC_TH,28,303,61,11
+    COMBOBOX        IDC_COMBO_ES_MX,93,315,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "MexicanSpanish",IDC_STATIC_ES_MX,28,317,61,11
+    COMBOBOX        IDC_COMBO_UK,93,329,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Ukrainian",IDC_STATIC_UK,28,331,61,11
+    COMBOBOX        IDC_COMBO_RO,93,343,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Romanian",IDC_STATIC_RO,28,345,61,11
+    COMBOBOX        IDC_COMBO_BG,93,357,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Bulgarian",IDC_STATIC_BG,28,359,61,11
+    COMBOBOX        IDC_COMBO_SK,93,371,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Slovak",IDC_STATIC_SK,28,373,61,11
+    COMBOBOX        IDC_COMBO_SR_CYRILLIC,93,385,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "SerbianCyrillic",IDC_STATIC_SR_CYRILLIC,28,387,61,11
+    COMBOBOX        IDC_COMBO_GR,93,399,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Greek",IDC_STATIC_GR,28,401,61,11
+    COMBOBOX        IDC_COMBO_HI,93,413,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Hindi",IDC_STATIC_HI,28,415,61,11
+    COMBOBOX        IDC_COMBO_NL_BE,93,427,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Flemish",IDC_STATIC_NL_BE,28,429,61,11
+    COMBOBOX        IDC_COMBO_LT,93,441,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Lithuania",IDC_STATIC_LT,28,443,61,11
+    COMBOBOX        IDC_COMBO_LV,93,455,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Latvian",IDC_STATIC_LV,28,457,61,11
+    COMBOBOX        IDC_COMBO_SL,93,469,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Slovenian",IDC_STATIC_SL,28,471,61,11
+    COMBOBOX        IDC_COMBO_EN_IN,93,483,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "English(IN)",IDC_STATIC_EN_IN,28,485,61,11
+    COMBOBOX        IDC_COMBO_TA,93,497,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Tamil",IDC_STATIC_TA,28,499,61,11
+    COMBOBOX        IDC_COMBO_EN_US,93,511,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "English(US)",IDC_STATIC_EN_US,28,513,61,11
+    COMBOBOX        IDC_COMBO_EN_GB,93,525,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "English(GB)",IDC_STATIC_EN_GB,28,527,61,11
+    COMBOBOX        IDC_COMBO_ET,93,539,30,39,CBS_DROPDOWNLIST | CBS_SORT | WS_VSCROLL | WS_TABSTOP
+    LTEXT           "Eesti",IDC_STATIC_ET,28,541,61,11
+
+END
+
+IDD_SITUATION_SET DIALOGEX 0, 0, 519, 303
+STYLE DS_SETFONT | DS_MODALFRAME | WS_MINIMIZEBOX | WS_POPUP | WS_CAPTION
+CAPTION "状況設定"
+FONT 9, "ＭＳ Ｐゴシック", 0, 0, 0x0
+BEGIN
+    DEFPUSHBUTTON   "適用",IDAPPLY,78,166,31,14
+    PUSHBUTTON      "閉じる",IDCLOSE,287,282,51,15
+    GROUPBOX        "状況適応予測",IDC_STATIC_SITUATION,7,7,105,74
+    CONTROL         "日付(月)判別",IDC_CHECK_SEASON,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,13,20,90,12
+    CONTROL         "相手に合わせて予測",IDC_CHECK_PARTNER,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,13,48,90,12
+    CONTROL         "いきなり予測",IDC_CHECK_SUDDEN,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,13,63,90,12
+    CONTROL         "予測候補色装飾",IDC_CHECK_COLORING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,89,69,12
+    CONTROL         "候補フィルタ",IDC_CHECK_FILTERING,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,103,69,12
+    COMBOBOX        IDC_COMBO_SEASON,42,124,21,60,CBS_DROPDOWNLIST | CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_TIME,88,124,22,141,CBS_DROPDOWNLIST | CBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO_RECEIVER,33,144,77,74,CBS_DROPDOWNLIST | CBS_NOINTEGRALHEIGHT | WS_TABSTOP
+    LTEXT           "宛名：",IDC_STATIC_RECEIVER,11,146,20,10,SS_CENTERIMAGE
+    LTEXT           "日付(月)：",IDC_STATIC_SEASON,11,125,30,10,SS_CENTERIMAGE
+    LTEXT           "時刻：",IDC_STATIC_TIME,68,126,20,10,SS_CENTERIMAGE
+    GROUPBOX        "バイアス値情報",IDC_STATIC_STATE_INFO,133,7,374,267
+    EDITTEXT        IDC_EDIT_BIAS1,225,20,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS2,225,34,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS3,225,48,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS4,225,61,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS5,225,75,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS6,225,89,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS7,225,103,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS8,225,117,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS9,225,131,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS10,225,145,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS11,225,159,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS12,225,173,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS13,225,188,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS14,225,202,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS15,225,216,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS16,225,229,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS17,307,20,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS18,307,34,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS19,307,48,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS20,307,61,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS21,307,75,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS22,307,89,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS23,307,103,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS24,307,117,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS25,307,131,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS26,307,145,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS27,307,159,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS28,307,173,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS29,307,187,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS30,307,201,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS31,307,214,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS32,307,228,23,13,ES_RIGHT
+    RTEXT           "FIELD_PERSON：",IDC_STATIC_ELEMENT_NUM1,137,22,86,10,SS_CENTERIMAGE
+    RTEXT           "FIELD_NOUN：",IDC_STATIC_ELEMENT_NUM2,137,36,86,10,SS_CENTERIMAGE
+    RTEXT           "FIELD_HEAD：",IDC_STATIC_ELEMENT_NUM3,137,49,86,10,SS_CENTERIMAGE
+    RTEXT           "EXPRESSION_COLLOQUIAL：",IDC_STATIC_ELEMENT_NUM4,137,63,86,10,SS_CENTERIMAGE
+    RTEXT           "EXPRESSION_WRITTEN：",IDC_STATIC_ELEMENT_NUM5,137,77,86,10,SS_CENTERIMAGE
+    RTEXT           "TIME_MORNING：",IDC_STATIC_ELEMENT_NUM6,137,91,86,10,SS_CENTERIMAGE
+    RTEXT           "TIME_NOON：",IDC_STATIC_ELEMENT_NUM7,137,105,86,10,SS_CENTERIMAGE
+    RTEXT           "TIME_NIGHT：",IDC_STATIC_ELEMENT_NUM8,137,119,86,10,SS_CENTERIMAGE
+    RTEXT           "TIME_PAST：",IDC_STATIC_ELEMENT_NUM9,137,133,86,10,SS_CENTERIMAGE
+    RTEXT           "TIME_FUTURE：",IDC_STATIC_ELEMENT_NUM10,137,147,86,10,SS_CENTERIMAGE
+    RTEXT           "FEEL_PLUS：",IDC_STATIC_ELEMENT_NUM11,137,161,86,10,SS_CENTERIMAGE
+    RTEXT           "FEEL_MINUS：",IDC_STATIC_ELEMENT_NUM12,137,175,86,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_JAN：",IDC_STATIC_ELEMENT_NUM13,137,189,86,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_FEB：",IDC_STATIC_ELEMENT_NUM14,137,203,86,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_MAR：",IDC_STATIC_ELEMENT_NUM15,137,217,86,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_APR：",IDC_STATIC_ELEMENT_NUM16,137,231,86,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_MAY：",IDC_STATIC_ELEMENT_NUM17,253,22,52,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_JUN：",IDC_STATIC_ELEMENT_NUM18,253,36,52,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_JUL：",IDC_STATIC_ELEMENT_NUM19,253,49,52,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_AUG：",IDC_STATIC_ELEMENT_NUM20,253,63,52,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_SEP：",IDC_STATIC_ELEMENT_NUM21,253,77,52,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_OCT：",IDC_STATIC_ELEMENT_NUM22,253,91,52,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_NOV：",IDC_STATIC_ELEMENT_NUM23,253,105,52,10,SS_CENTERIMAGE
+    RTEXT           "MONTH_DEC：",IDC_STATIC_ELEMENT_NUM24,253,119,52,10,SS_CENTERIMAGE
+    RTEXT           "AREA_KANSAI：",IDC_STATIC_ELEMENT_NUM25,253,133,52,10,SS_CENTERIMAGE
+    RTEXT           "DAILY_PLACE：",IDC_STATIC_ELEMENT_NUM26,253,147,52,10,SS_CENTERIMAGE
+    RTEXT           "DAILY_RIDE：",IDC_STATIC_ELEMENT_NUM27,253,161,52,10,SS_CENTERIMAGE
+    RTEXT           "DAILY_FOOD：",IDC_STATIC_ELEMENT_NUM28,253,175,52,10,SS_CENTERIMAGE
+    RTEXT           "DAILY_DRINK：",IDC_STATIC_ELEMENT_NUM29,253,189,52,10,SS_CENTERIMAGE
+    RTEXT           "DAILY_WMEDIA：",IDC_STATIC_ELEMENT_NUM30,253,203,52,10,SS_CENTERIMAGE
+    RTEXT           "DAILY_RMEDIA：",IDC_STATIC_ELEMENT_NUM31,253,217,52,10,SS_CENTERIMAGE
+    RTEXT           "RESERVED_DIC：",IDC_STATIC_ELEMENT_NUM32,253,231,52,10,SS_CENTERIMAGE
+    DEFPUSHBUTTON   "取得",IDC_GET_BIAS,248,252,37,14
+    PUSHBUTTON      "設定",IDC_SET_BIAS,293,252,37,14
+    CONTROL         "時刻判別",IDC_CHECK_TIME,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,13,34,90,12
+    EDITTEXT        IDC_EDIT_BIAS33,394,20,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS34,394,34,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS35,394,48,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS36,394,62,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS37,394,75,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS38,394,89,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS39,394,103,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS40,394,117,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS41,394,131,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS42,394,145,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS43,394,159,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS44,394,173,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS45,394,187,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS46,394,201,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS47,394,213,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS48,394,227,23,13,ES_RIGHT
+    RTEXT           "FIELD_ADDRESS：",IDC_STATIC_ELEMENT_NUM33,335,22,57,10,SS_CENTERIMAGE
+    RTEXT           "FIELD_EMAIL：",IDC_STATIC_ELEMENT_NUM34,340,36,52,10,SS_CENTERIMAGE
+    RTEXT           "EMOJI：",IDC_STATIC_ELEMENT_NUM35,340,50,52,10,SS_CENTERIMAGE
+    RTEXT           "KAOMOJI：",IDC_STATIC_ELEMENT_NUM36,340,64,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM37,340,77,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM38,340,91,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM39,340,105,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM40,340,119,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM41,340,133,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM42,340,147,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM43,340,161,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM44,340,175,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM45,340,189,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM46,340,203,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM47,340,217,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM48,340,231,52,10,SS_CENTERIMAGE
+    EDITTEXT        IDC_EDIT_BIAS49,478,19,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS50,478,33,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS51,478,47,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS52,478,61,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS53,478,75,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS54,478,89,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS55,478,103,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS56,478,117,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS57,478,131,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS58,478,145,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS59,478,159,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS60,478,173,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS61,478,187,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS62,478,201,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS63,478,213,23,13,ES_RIGHT
+    EDITTEXT        IDC_EDIT_BIAS64,478,227,23,13,ES_RIGHT
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM49,424,22,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM50,424,36,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM51,424,50,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM52,424,64,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM53,424,77,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM54,424,91,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM55,424,105,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM56,424,119,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM57,424,133,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM58,424,147,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM59,424,161,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM60,424,175,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM61,424,189,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM62,424,203,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM63,424,217,52,10,SS_CENTERIMAGE
+    RTEXT           "TMP_KIND：",IDC_STATIC_ELEMENT_NUM64,424,231,52,10,SS_CENTERIMAGE
+END
+
+IDD_DIRECT_INPUT DIALOG  0, 0, 277, 83
+STYLE DS_SETFONT | DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Direct Input"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    DEFPUSHBUTTON   "Input",IDOK,160,52,50,14
+    PUSHBUTTON      "Cancel",IDCANCEL,214,52,50,14
+    PUSHBUTTON      "File",IDC_B_FILE,105,52,50,14
+    CONTROL         "",IDC_DIRECT_INPUT,"RICHEDIT",WS_BORDER | WS_TABSTOP,13,19,251,23
+    GROUPBOX        "ダイレクト入力",IDC_STATIC_DIRECTINPUT,7,7,263,67
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041104b0"
+        BEGIN
+            VALUE "FileDescription", "IWnnSample MFC ｱﾌﾟﾘｹｰｼｮﾝ"
+            VALUE "FileVersion", "1, 0, 0, 1"
+            VALUE "InternalName", "IWnnSample"
+            VALUE "LegalCopyright", "Copyright (C) OMRON DIGITAL Co., Ltd. 2008-2025 All Rights Reserved."
+            VALUE "OriginalFilename", "IWnnSample.EXE"
+            VALUE "ProductName", "IWnnSample ｱﾌﾟﾘｹｰｼｮﾝ"
+            VALUE "ProductVersion", "1, 0, 0, 1"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x411, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_IWNNSAMPLE_DIALOG, DIALOG
+    BEGIN
+        LEFTMARGIN, 4
+        RIGHTMARGIN, 440
+        BOTTOMMARGIN, 431
+    END
+
+    IDD_FONT_SET, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 180
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 105
+    END
+
+    IDD_TOGGLE_SET, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 180
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 512
+    END
+
+    IDD_SITUATION_SET, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 511
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 297
+    END
+
+    IDD_DIRECT_INPUT, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 270
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 74
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MENU1 MENU 
+BEGIN
+    POPUP "File(&F)"
+    BEGIN
+        MENUITEM "Exit(&X)",                    IDM_FILE_EXIT
+    END
+    POPUP "InputMode(&I)"
+    BEGIN
+        POPUP "Japanese"
+        BEGIN
+            MENUITEM "Japanese -10 Key-",           IDM_LANG_JAPAN10
+            MENUITEM "Japanese -Full Key-",         IDM_LANG_JAPAN_F
+        END
+        POPUP "U.S. English"
+        BEGIN
+            MENUITEM "English - Full Key-",         IDM_LANG_ENGLISH_F
+        END
+        POPUP "G.B. English"
+        BEGIN
+            MENUITEM "English - Full Key-",         IDM_LANG_ENGLISH_GB_F
+        END
+        POPUP "A.U. English"
+        BEGIN
+            MENUITEM "English - Full Key-",         IDM_LANG_ENGLISH_AU_F
+        END
+        POPUP "M.E. English"
+        BEGIN
+            MENUITEM "English - Full Key-",         IDM_LANG_ENGLISH_ME_F
+        END
+        POPUP "I.N. English"
+        BEGIN
+            MENUITEM "English - Full Key-",         IDM_LANG_ENGLISH_IN_F
+        END
+        POPUP "Simplified Chinese"
+        BEGIN
+            MENUITEM "Simplified Chinese -PinYin 10 Key Single-", IDM_LANG_CHINAP_10S
+            MENUITEM "Simplified Chinese -PinYin Full Key-", IDM_LANG_CHINAP_F
+            MENUITEM "Simplified Chinese -Stroke-", IDM_LANG_CHINAP_HG
+            MENUITEM "Simplified Chinese -Wubi-", IDM_LANG_CHINAP_W_F
+        END
+        POPUP "Traditional Chinese"
+        BEGIN
+            MENUITEM "Traditional Chinese -PinYin Full Key-", IDM_LANG_CHINAPH_F
+            MENUITEM "Traditional Chinese -Bopomofo Full Key-", IDM_LANG_CHINAB_F
+            MENUITEM "Traditional Chinese -Cangjie Full Key Full-", IDM_LANG_CHINACG_FF
+            MENUITEM "Traditional Chinese -Cangjie Full Key Quick-", IDM_LANG_CHINACG_FQ
+        END
+        POPUP "Cantonese (Simplified)"
+        BEGIN
+            MENUITEM "Cantonese (Simplified) -Jyutping Full Key-", IDM_LANG_CHINAGDJP_F
+            MENUITEM "Cantonese (Simplified) -Stroke-", IDM_LANG_CHINAYGDS
+        END
+        POPUP "Cantonese (Traditional)"
+        BEGIN
+            MENUITEM "Cantonese (Traditional) -Jyutping Full Key-", IDM_LANG_CHINAJP_F
+            MENUITEM "Cantonese (Traditional) -Cangjie Full Key Full-", IDM_LANG_CHINAYCG_FF
+            MENUITEM "Cantonese (Traditional) -Cangjie Full Key Quick-", IDM_LANG_CHINAYCG_FQ
+            MENUITEM "Cantonese (Traditional) -Stroke-", IDM_LANG_CHINAYS
+        END
+        POPUP "Korean"
+        BEGIN
+            MENUITEM "Korean -Full Key-",           IDM_LANG_KOREA_F
+            MENUITEM "Korean -Chunjiin (10 Key)-",  IDM_LANG_KOREA_10
+            MENUITEM "Korean -Initial Full Key-",   IDM_LANG_KOREA_INITIAL_F
+        END
+        POPUP "Arabic"
+        BEGIN
+            MENUITEM "Arabic -Full Key-",           IDM_LANG_ARABIC_F
+        END
+        POPUP "B.R. Portuguese"
+        BEGIN
+            MENUITEM "Portuguese -Full Key-",       IDM_LANG_PORTUGUESE_BR_F
+        END
+        POPUP "Bengali"
+        BEGIN
+            MENUITEM "Bengali -inscript- -Full Key-", IDM_LANG_BENGALI_INSCRIPT_F
+            MENUITEM "Bengali -qwerty- -Full Key-", IDM_LANG_BENGALI_QWERTY_F
+        END
+        POPUP "Bulgarian"
+        BEGIN
+            MENUITEM "Bulgarian -Full Key-",        IDM_LANG_BULGARIAN_F
+        END
+        POPUP "Croatian"
+        BEGIN
+            MENUITEM "Croatian -Full Key-",         IDM_LANG_CROATIAN_F
+        END
+        POPUP "Czech"
+        BEGIN
+            MENUITEM "Czech -Full Key-",            IDM_LANG_CZECH_F
+        END
+        POPUP "Danish"
+        BEGIN
+            MENUITEM "Danish -Full Key-",           IDM_LANG_DANISH_F
+        END
+        POPUP "Finnish"
+        BEGIN
+            MENUITEM "Finnish -Full Key-",          IDM_LANG_FINNISH_F
+        END
+        POPUP "Flemish"
+        BEGIN
+            MENUITEM "Flemish -Full Key-",          IDM_LANG_FLEMISH_F
+        END
+        POPUP "French"
+        BEGIN
+            MENUITEM "French -Full Key-",           IDM_LANG_FRENCH_F
+        END
+        POPUP "FrenchCanada"
+        BEGIN
+            MENUITEM "FrenchCanada -Full Key-",     IDM_LANG_FRENCHCANADA_F
+        END
+        POPUP "German"
+        BEGIN
+            MENUITEM "German -Full Key-",           IDM_LANG_GERMAN_F
+        END
+        POPUP "Greek"
+        BEGIN
+            MENUITEM "Greek -Full Key-",            IDM_LANG_GREEK_F
+        END
+        POPUP "Hebrew"
+        BEGIN
+            MENUITEM "Hebrew -Full Key-",           IDM_LANG_HEBREW_F
+        END
+        POPUP "Hindi"
+        BEGIN
+            MENUITEM "Hindi -Full Key-",            IDM_LANG_HINDI_F
+        END
+        POPUP "Hungarian"
+        BEGIN
+            MENUITEM "Hungarian -Full Key-",        IDM_LANG_HUNGARIAN_F
+        END
+        POPUP "Indonesian"
+        BEGIN
+            MENUITEM "Indonesian -Full Key-",       IDM_LANG_INDONESIAN_F
+        END
+        POPUP "Italian"
+        BEGIN
+            MENUITEM "Italian -Full Key-",          IDM_LANG_ITALIAN_F
+        END
+        POPUP "Latvian", MENUBARBREAK // 次の列に切り替え
+        BEGIN
+            MENUITEM "Latvian -Full Key-",          IDM_LANG_LATVIAN_F
+        END
+        POPUP "Lithuania"
+        BEGIN
+            MENUITEM "Lithuania -Full Key-",        IDM_LANG_LITHUANIAN_F
+        END
+        POPUP "Malay"
+        BEGIN
+            MENUITEM "Malay -Full Key-",            IDM_LANG_MALAY_F
+        END
+        POPUP "Netherlandic"
+        BEGIN
+            MENUITEM "Netherlandic -Full Key-",     IDM_LANG_NETHERLANDIC_F
+        END
+        POPUP "Norwegian"
+        BEGIN
+            MENUITEM "Norwegian -Full Key-",        IDM_LANG_NORWEGIAN_F
+        END
+        POPUP "P.T. Portuguese"
+        BEGIN
+            MENUITEM "Portuguese -Full Key-",       IDM_LANG_PORTUGUESE_F
+        END
+        POPUP "Polish"
+        BEGIN
+            MENUITEM "Polish -Full Key-",           IDM_LANG_POLISH_F
+        END
+        POPUP "Romanian"
+        BEGIN
+            MENUITEM "Romanian -Full Key-",         IDM_LANG_ROMANIAN_F
+        END
+        POPUP "Russian"
+        BEGIN
+            MENUITEM "Russian -Full Key-",          IDM_LANG_RUSSIAN_F
+        END
+        POPUP "Serbian"
+        BEGIN
+            MENUITEM "Serbian -latin- -Full Key-",  IDM_LANG_SERBIAN_LATIN_F
+            MENUITEM "Serbian -cyrillic- -Full Key-", IDM_LANG_SERBIAN_CYRILLIC_F
+        END
+        POPUP "Slovak"
+        BEGIN
+            MENUITEM "Slovak -Full Key-",           IDM_LANG_SLOVAK_F
+        END
+        POPUP "Slovenian"
+        BEGIN
+            MENUITEM "Slovenian -Full Key-",          IDM_LANG_SLOVENIAN_F
+        END
+        POPUP "Spanish (Mexico)"
+        BEGIN
+            MENUITEM "Spanish (Mexico) -Full Key-", IDM_LANG_MEXICANSPANISH_F
+        END
+        POPUP "Spanish"
+        BEGIN
+            MENUITEM "Spanish -Full Key-",          IDM_LANG_ESPANOL_F
+        END
+        POPUP "Swedish"
+        BEGIN
+            MENUITEM "Swedish -Full Key-",          IDM_LANG_SWEDISH_F
+        END
+        POPUP "Tamil"
+        BEGIN
+            MENUITEM "Tamil -Full Key-",             IDM_LANG_TAMIL_F
+        END
+        POPUP "Thai"
+        BEGIN
+            MENUITEM "Thai -Full Key-",             IDM_LANG_THAI_F
+        END
+        POPUP "Turkish"
+        BEGIN
+            MENUITEM "Trukish -Full Key-",          IDM_LANG_TURKISH_F
+        END
+        POPUP "Ukrainian"
+        BEGIN
+            MENUITEM "Ukrainian -Full Key-",        IDM_LANG_UKRAINIAN_F
+        END
+        POPUP "Vietnamese"
+        BEGIN
+            MENUITEM "Vietnamese -Full Key-",       IDM_LANG_VIETNAMESE_F
+        END
+        POPUP "Eesti"
+        BEGIN
+            MENUITEM "Eesti -Full Key-",       IDM_LANG_EESTI_F
+        END
+
+    END
+    POPUP "Setting(&S)"
+    BEGIN
+        MENUITEM "Fonts(&F)",                   IDM_SETTING_FONT
+        MENUITEM "Toggle(&T)",                  IDM_SETTING_TOGGLE
+        MENUITEM "Situation(&S)",               IDM_SETTING_SITUATION
+        MENUITEM "DirectInput(&D)",             IDM_SETTING_DIRECTINPUT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_BITMAP1             BITMAP                  ".\\bmp\\background_10.bmp"
+IDB_BITMAP9             BITMAP                  "bmp\\background_CN_10_STROKE.bmp"
+IDB_BITMAP10            BITMAP                  "bmp\\background_CN_full.bmp"
+IDB_BITMAP14            BITMAP                  "bmp\\background_CN_10_STROKES.bmp"
+IDB_BITMAP23            BITMAP                  "bmp\\background_CN_10_STROKEA.bmp"
+IDB_BITMAP25            BITMAP                  "bmp\\background_CN_fullA.bmp"
+IDB_BMP_CN10            BITMAP                  "bmp\\Demo1_CN.bmp"
+IDB_BMP_CN10_A          BITMAP                  "bmp\\Demo1_CN_A.bmp"
+IDB_BMP_CN10_S          BITMAP                  "bmp\\Demo1_CN_S.bmp"
+IDB_BMP_CNFULL          BITMAP                  "bmp\\Demo2_CN.bmp"
+IDB_BMP_CNFULL_A        BITMAP                  "bmp\\Demo2_CN_A.bmp"
+IDB_BMP_CNFULL_S        BITMAP                  "bmp\\Demo2_CN_S.bmp"
+IDB_BMP_CNSTROKEFULL    BITMAP                  "bmp\\Demo2_CN2.bmp"
+IDB_BMP_CNSTROKEFULL_A  BITMAP                  "bmp\\Demo2_CN2_A.bmp"
+IDB_BMP_CNSTROKEFULL_S  BITMAP                  "bmp\\Demo2_CN2_S.bmp"
+IDB_BMP_ENFULL          BITMAP                  "bmp\\Demo2_EN.bmp"
+IDB_BMP_ENFULL_A        BITMAP                  "bmp\\Demo2_EN_A.bmp"
+IDB_BMP_ENFULL_S        BITMAP                  "bmp\\Demo2_EN_S.bmp"
+IDB_BMP_ENUMLAUTFULL    BITMAP                  "bmp\\Demo2_EN_UMLAUT.bmp"
+IDB_BMP_ENUMLAUTFULL_A  BITMAP                  "bmp\\Demo2_EN_UMLAUT_A.bmp"
+IDB_BMP_ENUMLAUTFULL_S  BITMAP                  "bmp\\Demo2_EN_UMLAUT_S.bmp"
+IDB_BMP_JP10_A          BITMAP                  "bmp\\Demo1_JP_A.bmp"
+IDB_BMP_JP10_S          BITMAP                  "bmp\\Demo1_JP_S.bmp"
+IDB_BMP_JPFULL          BITMAP                  "bmp\\Demo2_JP.bmp"
+IDB_BMP_JPFULL_A        BITMAP                  "bmp\\Demo2_JP_A.bmp"
+IDB_BMP_JPFULL_S        BITMAP                  "bmp\\Demo2_JP_S.bmp"
+IDB_BMP_KOFULL          BITMAP                  "bmp\\Demo2_KO.bmp"
+IDB_BMP_KOFULL_A        BITMAP                  "bmp\\Demo2_KO_A.bmp"
+IDB_BMP_KOFULL_S        BITMAP                  "bmp\\Demo2_KO_S.bmp"
+IDB_BMP_KO10            BITMAP                  "bmp\\Demo2_KO_ten.bmp"
+IDB_BMP_KO10_A          BITMAP                  "bmp\\Demo2_KO_ten_A.bmp"
+IDB_BMP_KO10_S          BITMAP                  "bmp\\Demo2_KO_ten_S.bmp"
+IDB_BMP_RUFULL          BITMAP                  "bmp\\Demo2_RU.bmp"
+IDB_BMP_RUFULL_A        BITMAP                  "bmp\\Demo2_RU_A.bmp"
+IDB_BMP_RUFULL_S        BITMAP                  "bmp\\Demo2_RU_S.bmp"
+IDB_BMP_JP10            BITMAP                  "bmp\\Demo1_JP.bmp"
+IDB_BMP_ESFULL          BITMAP                  "bmp\\Demo2_ES.bmp"
+IDB_BMP_ESFULL_A        BITMAP                  "bmp\\Demo2_ES_A.bmp"
+IDB_BMP_ESFULL_S        BITMAP                  "bmp\\Demo2_ES_S.bmp"
+IDB_BMP_FRFULL          BITMAP                  "bmp\\Demo2_FR.bmp"
+IDB_BMP_FRFULL_A        BITMAP                  "bmp\\Demo2_FR_A.bmp"
+IDB_BMP_FRFULL_S        BITMAP                  "bmp\\Demo2_FR_S.bmp"
+IDB_BMP_ITFULL          BITMAP                  "bmp\\Demo2_IT.bmp"
+IDB_BMP_ITFULL_A        BITMAP                  "bmp\\Demo2_IT_A.bmp"
+IDB_BMP_ITFULL_S        BITMAP                  "bmp\\Demo2_IT_S.bmp"
+IDB_BMP_PTFULL          BITMAP                  "bmp\\Demo2_PT.bmp"
+IDB_BMP_PTFULL_A        BITMAP                  "bmp\\Demo2_PT_A.bmp"
+IDB_BMP_PTFULL_S        BITMAP                  "bmp\\Demo2_PT_S.bmp"
+IDB_BMP_DEFULL          BITMAP                  "bmp\\Demo2_DE.bmp"
+IDB_BMP_DEFULL_A        BITMAP                  "bmp\\Demo2_DE_A.bmp"
+IDB_BMP_DEFULL_S        BITMAP                  "bmp\\Demo2_DE_S.bmp"
+IDB_BITMAP16            BITMAP                  "bmp\\background_CN_fullS.bmp"
+IDB_BMP_NLFULL          BITMAP                  "bmp\\Demo2_NL.bmp"
+IDB_BMP_NLFULL_A        BITMAP                  "bmp\\Demo2_NL_A.bmp"
+IDB_BMP_NLFULL_S        BITMAP                  "bmp\\Demo2_NL_S.bmp"
+IDB_BMP_CSFULL          BITMAP                  "bmp\\Demo2_CS.bmp"
+IDB_BMP_CSFULL_A        BITMAP                  "bmp\\Demo2_CS_A.bmp"
+IDB_BMP_CSFULL_S        BITMAP                  "bmp\\Demo2_CS_S.bmp"
+IDB_BMP_PLFULL          BITMAP                  "bmp\\Demo2_PL.bmp"
+IDB_BMP_PLFULL_A        BITMAP                  "bmp\\Demo2_PL_A.bmp"
+IDB_BMP_PLFULL_S        BITMAP                  "bmp\\Demo2_PL_S.bmp"
+IDB_BMP_SVFULL          BITMAP                  "bmp\\Demo2_SV.bmp"
+IDB_BMP_SVFULL_A        BITMAP                  "bmp\\Demo2_SV_A.bmp"
+IDB_BMP_SVFULL_S        BITMAP                  "bmp\\Demo2_SV_S.bmp"
+IDB_BMP_NOFULL          BITMAP                  "bmp\\Demo2_NO.bmp"
+IDB_BMP_NOFULL_A        BITMAP                  "bmp\\Demo2_NO_A.bmp"
+IDB_BMP_NOFULL_S        BITMAP                  "bmp\\Demo2_NO_S.bmp"
+IDB_BMP_TWBOPOMOFOFULL  BITMAP                  "bmp\\Demo2_CN3.bmp"
+IDB_BMP_TWCGFULL        BITMAP                  "bmp\\Demo2_TWCG.bmp"
+IDB_BMP_HKCGFULL        BITMAP                  "bmp\\Demo2_HKCG.bmp"
+IDB_BMP_FR_CAFULL       BITMAP                  "bmp\\Demo2_FR_CA.bmp"
+IDB_BMP_FR_CAFULL_A     BITMAP                  "bmp\\Demo2_FR_CA_A.bmp"
+IDB_BMP_FR_CAFULL_S     BITMAP                  "bmp\\Demo2_FR_CA_S.bmp"
+IDB_BMP_DAFULL          BITMAP                  "bmp\\Demo2_DA.bmp"
+IDB_BMP_DAFULL_A        BITMAP                  "bmp\\Demo2_DA_A.bmp"
+IDB_BMP_DAFULL_S        BITMAP                  "bmp\\Demo2_DA_S.bmp"
+IDB_BMP_FIFULL          BITMAP                  "bmp\\Demo2_FI.bmp"
+IDB_BMP_FIFULL_A        BITMAP                  "bmp\\Demo2_FI_A.bmp"
+IDB_BMP_FIFULL_S        BITMAP                  "bmp\\Demo2_FI_S.bmp"
+IDB_BMP_TRFULL          BITMAP                  "bmp\\Demo2_TR.bmp"
+IDB_BMP_TRFULL_A        BITMAP                  "bmp\\Demo2_TR_A.bmp"
+IDB_BMP_TRFULL_S        BITMAP                  "bmp\\Demo2_TR_S.bmp"
+IDB_BMP_HUFULL          BITMAP                  "bmp\\Demo2_HU.bmp"
+IDB_BMP_HUFULL_A        BITMAP                  "bmp\\Demo2_HU_A.bmp"
+IDB_BMP_HUFULL_S        BITMAP                  "bmp\\Demo2_HU_S.bmp"
+IDB_BMP_HKBOPOMOFOFULL  BITMAP                  "bmp\\Demo2_CN3.bmp"
+IDB_BMP_ARFULL          BITMAP                  "bmp\\Demo2_AR.bmp"
+IDB_BMP_ARFULL_A        BITMAP                  "bmp\\Demo2_AR_A.bmp"
+IDB_BMP_ARFULL_S        BITMAP                  "bmp\\Demo2_AR_S.bmp"
+IDB_BMP_HEFULL          BITMAP                  "bmp\\Demo2_HE.bmp"
+IDB_BMP_HEFULL_A        BITMAP                  "bmp\\Demo2_HE_A.bmp"
+IDB_BMP_HEFULL_S        BITMAP                  "bmp\\Demo2_HE_S.bmp"
+IDB_BMP_VIFULL          BITMAP                  "bmp\\Demo2_VI.bmp"
+IDB_BMP_VIFULL_A        BITMAP                  "bmp\\Demo2_VI_A.bmp"
+IDB_BMP_VIFULL_S        BITMAP                  "bmp\\Demo2_VI_S.bmp"
+IDB_BMP_IDFULL          BITMAP                  "bmp\\Demo2_ID.bmp"
+IDB_BMP_IDFULL_A        BITMAP                  "bmp\\Demo2_ID_A.bmp"
+IDB_BMP_IDFULL_S        BITMAP                  "bmp\\Demo2_ID_S.bmp"
+IDB_BMP_THFULL           BITMAP                  "bmp\\Demo2_TH.bmp"
+IDB_BMP_THFULL_A         BITMAP                  "bmp\\Demo2_TH_A.bmp"
+IDB_BMP_THFULL_S         BITMAP                  "bmp\\Demo2_TH_S.bmp"
+IDB_BMP_ES_MXFULL        BITMAP                  "bmp\\Demo2_ES_MX.bmp"
+IDB_BMP_ES_MXFULL_A      BITMAP                  "bmp\\Demo2_ES_MX_A.bmp"
+IDB_BMP_ES_MXFULL_S      BITMAP                  "bmp\\Demo2_ES_MX_S.bmp"
+IDB_BMP_UKFULL           BITMAP                  "bmp\\Demo2_UK.bmp"
+IDB_BMP_UKFULL_A         BITMAP                  "bmp\\Demo2_UK_A.bmp"
+IDB_BMP_UKFULL_S         BITMAP                  "bmp\\Demo2_UK_S.bmp"
+IDB_BMP_ROFULL           BITMAP                  "bmp\\Demo2_RO.bmp"
+IDB_BMP_ROFULL_A         BITMAP                  "bmp\\Demo2_RO_A.bmp"
+IDB_BMP_ROFULL_S         BITMAP                  "bmp\\Demo2_RO_S.bmp"
+IDB_BMP_BGFULL           BITMAP                  "bmp\\Demo2_BG.bmp"
+IDB_BMP_BGFULL_A         BITMAP                  "bmp\\Demo2_BG_A.bmp"
+IDB_BMP_BGFULL_S         BITMAP                  "bmp\\Demo2_BG_S.bmp"
+IDB_BMP_HRFULL           BITMAP                  "bmp\\Demo2_HR.bmp"
+IDB_BMP_HRFULL_A         BITMAP                  "bmp\\Demo2_HR_A.bmp"
+IDB_BMP_HRFULL_S         BITMAP                  "bmp\\Demo2_HR_S.bmp"
+IDB_BMP_SKFULL           BITMAP                  "bmp\\Demo2_SK.bmp"
+IDB_BMP_SKFULL_A         BITMAP                  "bmp\\Demo2_SK_A.bmp"
+IDB_BMP_SKFULL_S         BITMAP                  "bmp\\Demo2_SK_S.bmp"
+IDB_BMP_SRLATINFULL      BITMAP                  "bmp\\Demo2_SR_LATIN.bmp"
+IDB_BMP_SRLATINFULL_A    BITMAP                  "bmp\\Demo2_SR_LATIN_A.bmp"
+IDB_BMP_SRLATINFULL_S    BITMAP                  "bmp\\Demo2_SR_LATIN_S.bmp"
+IDB_BMP_SRCYRILLICFULL   BITMAP                  "bmp\\Demo2_SR_CYRILLIC.bmp"
+IDB_BMP_SRCYRILLICFULL_A BITMAP                  "bmp\\Demo2_SR_CYRILLIC_A.bmp"
+IDB_BMP_SRCYRILLICFULL_S BITMAP                  "bmp\\Demo2_SR_CYRILLIC_S.bmp"
+IDB_BMP_MSFULL           BITMAP                  "bmp\\Demo2_MS.bmp"
+IDB_BMP_MSFULL_A         BITMAP                  "bmp\\Demo2_MS_A.bmp"
+IDB_BMP_MSFULL_S         BITMAP                  "bmp\\Demo2_MS_S.bmp"
+IDB_BMP_GRFULL           BITMAP                  "bmp\\Demo2_GR.bmp"
+IDB_BMP_GRFULL_A         BITMAP                  "bmp\\Demo2_GR_A.bmp"
+IDB_BMP_GRFULL_S         BITMAP                  "bmp\\Demo2_GR_S.bmp"
+IDB_BMP_HIFULL           BITMAP                  "bmp\\Demo2_HI.bmp"
+IDB_BMP_HIFULL_A         BITMAP                  "bmp\\Demo2_HI_A.bmp"
+IDB_BMP_HIFULL_S         BITMAP                  "bmp\\Demo2_HI_S.bmp"
+IDB_BMP_BNINSCRIPTFULL   BITMAP                  "bmp\\Demo2_BN_INSCRIPT.bmp"
+IDB_BMP_BNINSCRIPTFULL_A BITMAP                  "bmp\\Demo2_BN_INSCRIPT_A.bmp"
+IDB_BMP_BNINSCRIPTFULL_S BITMAP                  "bmp\\Demo2_BN_INSCRIPT_S.bmp"
+IDB_BMP_BNQWERTYFULL     BITMAP                  "bmp\\Demo2_BN_QWERTY.bmp"
+IDB_BMP_BNQWERTYFULL_A   BITMAP                  "bmp\\Demo2_BN_QWERTY_A.bmp"
+IDB_BMP_BNQWERTYFULL_S   BITMAP                  "bmp\\Demo2_BN_QWERTY_S.bmp"
+IDB_BMP_NL_BEFULL        BITMAP                  "bmp\\Demo2_NL_BE.bmp"
+IDB_BMP_NL_BEFULL_A      BITMAP                  "bmp\\Demo2_NL_BE_A.bmp"
+IDB_BMP_NL_BEFULL_S      BITMAP                  "bmp\\Demo2_NL_BE_S.bmp"
+IDB_BMP_LTFULL           BITMAP                  "bmp\\Demo2_LT.bmp"
+IDB_BMP_LTFULL_A         BITMAP                  "bmp\\Demo2_LT_A.bmp"
+IDB_BMP_LTFULL_S         BITMAP                  "bmp\\Demo2_LT_S.bmp"
+IDB_BMP_LVFULL           BITMAP                  "bmp\\Demo2_LV.bmp"
+IDB_BMP_LVFULL_A         BITMAP                  "bmp\\Demo2_LV_A.bmp"
+IDB_BMP_LVFULL_S         BITMAP                  "bmp\\Demo2_LV_S.bmp"
+IDB_BMP_SLFULL           BITMAP                  "bmp\\Demo2_SL.bmp"
+IDB_BMP_SLFULL_A         BITMAP                  "bmp\\Demo2_SL_A.bmp"
+IDB_BMP_SLFULL_S         BITMAP                  "bmp\\Demo2_SL_S.bmp"
+IDB_BMP_EN_IN_FULL       BITMAP                  "bmp\\Demo2_EN_IN.bmp"
+IDB_BMP_EN_IN_FULL_A     BITMAP                  "bmp\\Demo2_EN_IN_A.bmp"
+IDB_BMP_EN_IN_FULL_S     BITMAP                  "bmp\\Demo2_EN_IN_S.bmp"
+IDB_BMP_TA_FULL          BITMAP                  "bmp\\Demo2_TA.bmp"
+IDB_BMP_TA_FULL_A        BITMAP                  "bmp\\Demo2_TA_A.bmp"
+IDB_BMP_TA_FULL_S        BITMAP                  "bmp\\Demo2_TA_S.bmp"
+IDB_BMP_ET_FULL          BITMAP                  "bmp\\Demo2_ET.bmp"
+IDB_BMP_ET_FULL_A        BITMAP                  "bmp\\Demo2_ET_A.bmp"
+IDB_BMP_ET_FULL_S        BITMAP                  "bmp\\Demo2_ET_S.bmp"
+
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_FONT_SET DLGINIT
+BEGIN
+    IDC_CMB_SELECT_LANG, 0x403, 9, 0
+0x614a, 0x6170, 0x656e, 0x6573, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x6e45, 0x6c67, 0x7369, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 19, 0
+0x6953, 0x706d, 0x696c, 0x6966, 0x6465, 0x4320, 0x6968, 0x656e, 0x6573, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 20, 0
+0x7254, 0x6461, 0x7469, 0x6f69, 0x616e, 0x206c, 0x6843, 0x6e69, 0x7365, 0x0065, 
+    IDC_CMB_SELECT_LANG, 0x403, 21, 0
+0x6953, 0x706d, 0x696c, 0x6966, 0x6465, 0x4320, 0x6e61, 0x6f74, 0x656e, 0x6573, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 22, 0
+0x7254, 0x6461, 0x7469, 0x6f69, 0x616e, 0x206c, 0x6143, 0x746e, 0x6e6f, 0x7365, 0x0065, 
+    IDC_CMB_SELECT_LANG, 0x403, 7, 0
+0x6f4b, 0x6572, 0x6e61, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 7, 0
+0x7246, 0x6e65, 0x6863, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 13, 0
+0x7246, 0x6e65, 0x6863, 0x6143, 0x616e, 0x6164, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 7, 0
+0x6547, 0x6d72, 0x6e61, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x7053, 0x6e61, 0x7369, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 15, 0
+0x7053, 0x6e61, 0x7369, 0x2068, 0x654d, 0x6978, 0x6f63, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 11, 0
+0x6f50, 0x7472, 0x6775, 0x6575, 0x6573, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x7449, 0x6c61, 0x6169, 0x006e, 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x7552, 0x7373, 0x6169, 0x006e, 
+    IDC_CMB_SELECT_LANG, 0x403, 13, 0
+0x654e, 0x6874, 0x7265, 0x616c, 0x646e, 0x6369, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 6, 0
+0x7a43, 0x6365, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 7, 0
+0x6f50, 0x696c, 0x6873, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x7753, 0x6465, 0x7369, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 10, 0
+0x6f4e, 0x7772, 0x6765, 0x6169, 0x006e, 
+    IDC_CMB_SELECT_LANG, 0x403, 7, 0
+0x6144, 0x696e, 0x6873, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x6946, 0x6e6e, 0x7369, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x7554, 0x6b72, 0x7369, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 10, 0
+0x7548, 0x676e, 0x7261, 0x6169, 0x006e, 
+    IDC_CMB_SELECT_LANG, 0x403, 7, 0
+0x7241, 0x6261, 0x6369, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 7, 0
+0x6548, 0x7262, 0x7765, "\000" 
+    IDC_CMB_SELECT_LANG, 0x403, 11, 0
+0x6956, 0x7465, 0x616e, 0x656d, 0x6573, "\000"
+    IDC_CMB_SELECT_LANG, 0x403, 11, 0
+0x6e49, 0x6f64, 0x656e, 0x6973, 0x6e61, "\000"
+    IDC_CMB_SELECT_LANG, 0x403, 5, 0
+0x6854, 0x6961, "\000"
+    IDC_CMB_SELECT_LANG, 0x403, 10, 0
+0x6b55, 0x6172, 0x6e69, 0x6169, 0x006e,
+    IDC_CMB_SELECT_LANG, 0x403, 9, 0
+0x6f52, 0x616d, 0x696e, 0x6e61, "\000"
+    IDC_CMB_SELECT_LANG, 0x403, 10, 0
+0x7542, 0x676c, 0x7261, 0x6169, 0x006e,
+    IDC_CMB_SELECT_LANG, 0x403, 9, 0
+0x7243, 0x616f, 0x6974, 0x6e62, "\000"
+    IDC_CMB_SELECT_LANG, 0x403, 7, 0
+0x6c53, 0x766f, 0x6b61, "\000"
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x6553, 0x6272, 0x6169, 0x006e,
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x614d, 0x616c, 0x656e, 0x0079,
+    IDC_CMB_SELECT_LANG, 0x403, 6, 0
+0x7247, 0x6565, 0x006b,
+    IDC_CMB_SELECT_LANG, 0x403, 6, 0
+0x6948, 0x646e, 0x0069, 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x6542, 0x676e, 0x6c61, 0x0069, 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x6c46, 0x6d65, 0x7369, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 10, 0
+0x694c, 0x6874, 0x6175, 0x696e, 0x0061, 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x614c, 0x7674, 0x6169, 0x006e, 
+    IDC_CMB_SELECT_LANG, 0x403, 10, 0
+0x6c53, 0x766f, 0x6e65, 0x6169, 0x006e, 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x6e45, 0x6c67, 0x7369, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 8, 0
+0x6e45, 0x6c67, 0x7369, 0x0068, 
+    IDC_CMB_SELECT_LANG, 0x403, 6, 0
+0x6154, 0x696d, 0x006c, 
+    IDC_CMB_SELECT_LANG, 0x403, 6, 0
+0x6545, 0x7473, 0x0069, 
+    0
+END
+
+IDD_TOGGLE_SET DLGINIT
+BEGIN
+    IDC_COMBO_FR, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_FR, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_DE, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_DE, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_ES, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_ES, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_PT, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_PT, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_IT, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_IT, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_NL, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_NL, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_CS, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_CS, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_PL, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_PL, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_SV, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_SV, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_NO, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_NO, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_FR_CA, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_FR_CA, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_DA, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_DA, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_FI, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_FI, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_TR, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_TR, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_HU, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_HU, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_AR, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_AR, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_HE, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_HE, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_VI, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_VI, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_TH, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_TH, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_ES_MX, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_ES_MX, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_UK, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_UK, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_RO, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_RO, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_BG, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_BG, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_SK, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_SK, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_SR_CYRILLIC, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_SR_CYRILLIC, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_GR, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_GR, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_HI, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_HI, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_NL_BE, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_NL_BE, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_LT, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_LT, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_LV, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_LV, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_SL, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_SL, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_EN_IN, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_EN_IN, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_TA, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_TA, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_EN_US, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_EN_US, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_EN_GB, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_EN_GB, 0x403, 4, 0
+0x464f, 0x0046, 
+    IDC_COMBO_ET, 0x403, 3, 0
+0x4e4f, "\000" 
+    IDC_COMBO_ET, 0x403, 4, 0
+0x464f, 0x0046, 
+    0
+END
+
+IDD_SITUATION_SET DLGINIT
+BEGIN
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3130, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3230, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3330, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3430, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3530, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3630, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3730, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3830, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3930, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3031, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3131, "\000" 
+    IDC_COMBO_SEASON, 0x403, 3, 0
+0x3231, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3030, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3130, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3230, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3330, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3430, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3530, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3630, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3730, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3830, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3930, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3031, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3131, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3231, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3331, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3431, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3531, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3631, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3731, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3831, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3931, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3032, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3132, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3232, "\000" 
+    IDC_COMBO_TIME, 0x403, 3, 0
+0x3332, "\000" 
+    IDC_COMBO_RECEIVER, 0x403, 5, 0
+0xe38f, 0x698e, "\000" 
+    IDC_COMBO_RECEIVER, 0x403, 5, 0
+0x4697, 0x6c90, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE 
+BEGIN
+    IDS_ABOUTBOX            "IWnnSample のﾊﾞｰｼﾞｮﾝ情報(&A)..."
+END
+
+#endif    // 日本語 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+#ifdef _WIN32
+LANGUAGE 17, 1
+#pragma code_page(932)
+#endif //_WIN32
+#include "res\IWnnSample.rc2"  // Microsoft Visual C++ 以外のツールで編集されたリソース
+#include "l.jpn\afxres.rc"          // 標準のコンポーネント
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

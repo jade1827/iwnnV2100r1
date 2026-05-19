@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31624.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "IWnnSample", "IWnnSample.vcxproj", "{A5906821-851B-49FB-989A-E4F8ACBC4DBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5906821-851B-49FB-989A-E4F8ACBC4DBD}.Debug|Win32.ActiveCfg = Debug|Win32
+		{A5906821-851B-49FB-989A-E4F8ACBC4DBD}.Debug|Win32.Build.0 = Debug|Win32
+		{A5906821-851B-49FB-989A-E4F8ACBC4DBD}.Release|Win32.ActiveCfg = Release|Win32
+		{A5906821-851B-49FB-989A-E4F8ACBC4DBD}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7959146-E3E0-4BC5-AFC2-B4AE5B5F72A7}
+	EndGlobalSection
+EndGlobal

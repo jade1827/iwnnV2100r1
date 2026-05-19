@@ -1,0 +1,186 @@
+-------------------------------------------------------------------------------
+                                                                 [CONFIDENTIAL]
+                         [iWnn Sample Program Manual]
+
+     (C) Copyright OMRON DIGITAL Co., Ltd. 2015-2026 All Rights Reserved.
+-------------------------------------------------------------------------------
+
+    Contents
+        1. Introduction
+        2. Notice
+        3. How to compile
+        4. How to use
+
+
+1. Introduction
+
+  This book explains how to use a sample program and iWnn's demonstration
+  tool (IWnnSample.exe).
+
+
+2. Notice
+
+  Checked in Windows10. When used in another Windows OS, there may be a
+  different display in character indication or color indication.
+
+
+3. How to compile
+
+  This chapter explains how to make iWnn demonstration tool (IWnnSample.exe).
+
+  1. Copy the source code of iWnn.
+
+    Run the sample\win\IWnnSample\bom.bat.
+
+  2. Please use Microsoft Visual Studio 2019 or latest version.
+
+    Select "Start" menu → "Visual Studio 2019".
+
+  3. Open project files.
+
+    Select "Open a project or solution".
+    In the "Open Project" dialog, select the solution.
+    (sample\win\IWnnSample\IWnnSample.sln)
+
+  4. Compile a demonstration tool.
+
+    Choose a mode to compile.
+    Select "Build" menu → "Configuration Manager".
+    In the dialog, choose "Release" from "Active Solution Configuration"
+    and press "Close" button.
+    (a dialog is closed)
+
+    Then, select "Build" menu → "Rebuild IWnnSample" and compiles it.
+    A demonstration tool (sample\win\IWnnSample\IWnnSample.exe) is
+    created by compiling it.
+
+
+4. How to use
+
+  In this chapter, it explains how to start iWnn sample program
+  (IWnnSample.exe).
+
+  A sample program reads dictionaries at the time of start automatically.
+  The following dictionaries are in src\dic directory. Please arrange the
+  following dictionaries to a current directory to execute IWnnSample.exe.
+  The following configuration files are in src\conf directory.
+  Please arrange the following configuration files to a current directory to
+  execute IWnnSample.exe.
+
+  1. Execute sample program (IWnnSample.exe) on Windows.
+
+  2. You can exit the sample program by pressing [X] on the upper right corner
+     of dialog, or the "File" menu → "Exit".
+
+  3. You can enter text by pressing the key on the right side of the sample
+     program, 10Key or a Full keyboard.
+
+  4. A list of candidates is displayed.
+     When there is an objective word in a candidate,
+     choose the candidate with [↑][↓][←][→] (top/bottom/right/left) buttons
+     on the right side of the sample program, and please confirm it by pressing
+     [fix] button.
+
+  5. Other Instruction
+    Keyboard settings of the sample programs can be entered from PC keyboard
+    only when Full Keyboard.
+
+    [CLR] button, Backspace key
+      When you delete input characters, use [CLR] button or Backspace key.
+
+    [Fix] button
+      When you confirm a selected candidate, press [Fix] button or return key.
+
+    [↑][↓][←][→] buttons
+      Select other candidates to move up and down arrow keys or
+      [↑][↓][←][→] buttons.
+
+    [File] menu
+      [Exit] menu
+        Exit the application.
+
+    [InputMode] menu
+      You can change the input language mode.
+      Please select from the menu the language mode you want to input.
+
+    [Setting] menu
+      [Fonts] menu
+        Font setting dialog is displayed.
+        Change the display font for setting the current input language.
+        If you want to change the font, select a font you want to change in the
+        list, and press the "OK" button to select the font.
+
+      [Toggle] menu
+        Toggle setting dialog is displayed.
+        If there are characters that can be entered at the toggle input at Full
+        keyboard, Change toggle input ON / OFF.
+        Press the "OK" button to select one of the following.
+          [すべてON]   -> Toggle input setting is ON in all languages.
+          [すべてOFF]  -> Toggle input setting is OFF in all languages.
+          [個別に設定] -> Toggle input setting depend on the setting of each
+                          language.
+
+      [DirectInput] menu
+        Direct input dialog is displayed.
+        Use when you want to specify the input characters from a file or
+        you want to specify the input character directly.
+        You are available to paste the character in the input field by pressing
+        the "Ctrl + v" key.
+
+        [File] button
+          Read the file that is described the character you want to input, then
+          it displays in the input area.
+          For data files, please describe in UTF-16LE code.
+          Read the data up to the line feed code.
+
+        [Input] button
+          Set in the input area of the sample program as unfixed character
+          the contents of the input area.
+
+        [Cancel] button
+          Exit the direct input dialog.
+
+  6. About Window
+
+    Sample program display the screen configuration as a following.
+
+      +--------------------------------+
+      |        Application Menu        |
+      +-------------+------------------+
+      |             | LSK1   ↑   RSK1 |
+      | Input Area  |     ←Fix→      |
+      |             | LSK2   ↓   RSK2 |
+      +-------------+                  |
+      |  Candidate  |       CLR        |
+      |     Area    |                  |
+      |             |  10Key or        |
+      +-------------+  Full Keyboard   |
+      | Menu Button |                  |
+      +-------------+------------------+
+
+  7. About created files
+
+    The following files are created when you start this sample program in a
+    current directory.
+    If you do not need these, please remove.
+
+      candidateView.txt  Output candidates that appear on the latest list of
+                         candidates.
+      LoadDicInfo.txt    Output information of mount dictionary for the
+                         language mode of being set.
+
+
+    The following files are created when you finish this sample program in
+    src\rewrite directory.
+    If you do not need these, please remove.
+
+      nj_XX_userl.a      Learning Dictionary binary file
+      nj_XX_userw.a      User Dictionary binary file
+      nj_XX_ubase.ext    Frequency learning data binary file
+      njhrlgiji.ext      Part of speech link learning data binary file
+
+        XX：Represent the identity of each language mode. (ex：ja - Japanese)
+            Notation for each language, please refer to the description of the
+            dictionary directory.
+
+-------------------------------------------------------------------------------

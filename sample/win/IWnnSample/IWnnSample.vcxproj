@@ -1,0 +1,538 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <ProjectGuid>{A5906821-851B-49FB-989A-E4F8ACBC4DBD}</ProjectGuid>
+    <RootNamespace>IWnnSample</RootNamespace>
+    <Keyword>MFCProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseOfMfc>Static</UseOfMfc>
+    <CharacterSet>Unicode</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+    <OutDir>$(SolutionDir)$(Configuration)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+    <OutDir>$(SolutionDir)\</OutDir>
+    <IntDir>$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <AdditionalOptions>/F 10240000000
+ %(AdditionalOptions)</AdditionalOptions>
+      <Optimization>Disabled</Optimization>
+      <AdditionalIncludeDirectories>src_bom/src/include;src_bom/src/extension/giji;src_bom/src/extension/filter;src_bom/src_wfc/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;NJ_SEARCH_CACHE_SIZE=255;WLF_OPT_IWNN_V13;IWNN_SAMPLE_ENV_VC2005;WFC_DEMO;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <BrowseInformation>true</BrowseInformation>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <ForcedIncludeFiles>wfc_option.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalOptions>
+ %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalDependencies>uafxcwd.lib;libcmtd.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(OutDir)$(TargetName)$(TargetExt)</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <IgnoreSpecificDefaultLibraries>uafxcwd.lib libcmtd.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(TargetDir)$(TargetName).pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <HeapReserveSize>1000000000</HeapReserveSize>
+      <HeapCommitSize>1000000000</HeapCommitSize>
+      <StackReserveSize>0</StackReserveSize>
+      <StackCommitSize>0</StackCommitSize>
+      <EntryPointSymbol>wWinMainCRTStartup</EntryPointSymbol>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <AdditionalIncludeDirectories>src_bom/src/include;src_bom/src/extension/giji;src_bom/src/extension/filter;src_bom/src_wfc/include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;NJ_SEARCH_CACHE_SIZE=255;WLF_OPT_IWNN_V13;IWNN_SAMPLE_ENV_VC2005;WFC_DEMO;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ForcedIncludeFiles>wfc_option.h;%(ForcedIncludeFiles)</ForcedIncludeFiles>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0411</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>uafxcw.lib;libcmt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>$(SolutionDir)$(TargetName)$(TargetExt)</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <IgnoreSpecificDefaultLibraries>uafxcw.lib libcmt.lib;%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ProgramDatabaseFile>$(TargetDir)$(TargetName).pdb</ProgramDatabaseFile>
+      <SubSystem>Windows</SubSystem>
+      <EntryPointSymbol>wWinMainCRTStartup</EntryPointSymbol>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Manifest>
+      <EnableDpiAwareness>false</EnableDpiAwareness>
+    </Manifest>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="FontSet.cpp" />
+    <ClCompile Include="IWnnDirectInputDlg.cpp" />
+    <ClCompile Include="IWnnLanguage.cpp" />
+    <ClCompile Include="IWnnLanguage_ET.cpp" />
+    <ClCompile Include="IWnnLanguage_EN_IN.cpp" />
+    <ClCompile Include="IWnnLanguage_EN_ME.cpp" />
+    <ClCompile Include="IWnnLanguage_TA.cpp" />
+    <ClCompile Include="IWnnLanguage__ten.cpp" />
+    <ClCompile Include="IWnnLanguage_AR.cpp" />
+    <ClCompile Include="IWnnLanguage_BG.cpp" />
+    <ClCompile Include="IWnnLanguage_BN.cpp" />
+    <ClCompile Include="IWnnLanguage_CN.cpp" />
+    <ClCompile Include="IWnnLanguage_CN_Code.cpp" />
+    <ClCompile Include="IWnnLanguage_CN_Code_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_CN_M_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_CN_S_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_CN_Stroke_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_CN_Wubi.cpp" />
+    <ClCompile Include="IWnnLanguage_CS.cpp" />
+    <ClCompile Include="IWnnLanguage_DA.cpp" />
+    <ClCompile Include="IWnnLanguage_DE.cpp" />
+    <ClCompile Include="IWnnLanguage_EN.cpp" />
+    <ClCompile Include="IWnnLanguage_ES.cpp" />
+    <ClCompile Include="IWnnLanguage_ES_MX.cpp" />
+    <ClCompile Include="IWnnLanguage_FI.cpp" />
+    <ClCompile Include="IWnnLanguage_FR.cpp" />
+    <ClCompile Include="IWnnLanguage_FR_CA.cpp" />
+    <ClCompile Include="IWnnLanguage_GD.cpp" />
+    <ClCompile Include="IWnnLanguage_GD_Stroke_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_GR.cpp" />
+    <ClCompile Include="IWnnLanguage_HE.cpp" />
+    <ClCompile Include="IWnnLanguage_HI.cpp" />
+    <ClCompile Include="IWnnLanguage_HK.cpp" />
+    <ClCompile Include="IWnnLanguage_HK_M_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_HK_S_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_HK_Stroke_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_HKB.cpp" />
+    <ClCompile Include="IWnnLanguage_HKB_M_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_HKB_S_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_HKCG.cpp" />
+    <ClCompile Include="IWnnLanguage_HKCG_FQ.cpp" />
+    <ClCompile Include="IWnnLanguage_HR.cpp" />
+    <ClCompile Include="IWnnLanguage_HU.cpp" />
+    <ClCompile Include="IWnnLanguage_ID.cpp" />
+    <ClCompile Include="IWnnLanguage_IT.cpp" />
+    <ClCompile Include="IWnnLanguage_JP.cpp" />
+    <ClCompile Include="IWnnLanguage_JP_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_KO.cpp" />
+    <ClCompile Include="IWnnLanguage_KO_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_KO_initial.cpp" />
+    <ClCompile Include="IWnnLanguage_LT.cpp" />
+    <ClCompile Include="IWnnLanguage_LV.cpp" />
+    <ClCompile Include="IWnnLanguage_MS.cpp" />
+    <ClCompile Include="IWnnLanguage_NL.cpp" />
+    <ClCompile Include="IWnnLanguage_NL_BE.cpp" />
+    <ClCompile Include="IWnnLanguage_NO.cpp" />
+    <ClCompile Include="IWnnLanguage_PL.cpp" />
+    <ClCompile Include="IWnnLanguage_PT.cpp" />
+    <ClCompile Include="IWnnLanguage_RO.cpp" />
+    <ClCompile Include="IWnnLanguage_RU.cpp" />
+    <ClCompile Include="IWnnLanguage_S_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_SK.cpp" />
+    <ClCompile Include="IWnnLanguage_SR.cpp" />
+    <ClCompile Include="IWnnLanguage_SL.cpp" />
+    <ClCompile Include="IWnnLanguage_SV.cpp" />
+    <ClCompile Include="IWnnLanguage_TH.cpp" />
+    <ClCompile Include="IWnnLanguage_TR.cpp" />
+    <ClCompile Include="IWnnLanguage_TW.cpp" />
+    <ClCompile Include="IWnnLanguage_TW_M_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_TW_S_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_TWB.cpp" />
+    <ClCompile Include="IWnnLanguage_TWB_M_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_TWB_S_ten.cpp" />
+    <ClCompile Include="IWnnLanguage_TWCG.cpp" />
+    <ClCompile Include="IWnnLanguage_TWCG_FQ.cpp" />
+    <ClCompile Include="IWnnLanguage_UK.cpp" />
+    <ClCompile Include="IWnnLanguage_VI.cpp" />
+    <ClCompile Include="IWnnSample.cpp" />
+    <ClCompile Include="IWnnSampleDlg.cpp" />
+    <ClCompile Include="IWnnSampleToggleMgr.cpp" />
+    <ClCompile Include="IWnnSituationSetDlg.cpp" />
+    <ClCompile Include="IWnnToggleSetDlg.cpp" />
+    <ClCompile Include="StdAfx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">stdafx.h</PrecompiledHeaderFile>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeaderFile Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">stdafx.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <ClCompile Include="src_bom\src\engine\mmapi.c" />
+    <ClCompile Include="src_bom\src\engine\ncapi.c" />
+    <ClCompile Include="src_bom\src\engine\ncconv.c" />
+    <ClCompile Include="src_bom\src\engine\ndapi.c" />
+    <ClCompile Include="src_bom\src\engine\ndbdic.c" />
+    <ClCompile Include="src_bom\src\engine\ndcommon.c" />
+    <ClCompile Include="src_bom\src\engine\ndcorr.c" />
+    <ClCompile Include="src_bom\src\engine\ndfdic.c" />
+    <ClCompile Include="src_bom\src\engine\ndldic.c" />
+    <ClCompile Include="src_bom\src\engine\ndpdic.c" />
+    <ClCompile Include="src_bom\src\engine\ndrdic.c" />
+    <ClCompile Include="src_bom\src\engine\ndsdic.c" />
+    <ClCompile Include="src_bom\src\engine\ndtdic.c" />
+    <ClCompile Include="src_bom\src\engine\neapi.c" />
+    <ClCompile Include="src_bom\src\engine\necode.c" />
+    <ClCompile Include="src_bom\src\engine\nehomo.c" />
+    <ClCompile Include="src_bom\src\engine\nfapi.c" />
+    <ClCompile Include="src_bom\src\engine\nj_fio.c" />
+    <ClCompile Include="src_bom\src\engine\nj_regexp.c" />
+    <ClCompile Include="src_bom\src\engine\nj_str.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_aipgiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_cmpdg.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_fzkgiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_giji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_hrlgiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_nmcgiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_nmfgiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_nmscgiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_nmscgiji_ZH.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_pcpgiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_predg.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_rmngiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_smpgiji.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_ctrlconvg.c" />
+    <ClCompile Include="src_bom\src\extension\giji\ex_fepgiji.c" />
+    <ClCompile Include="src_bom\src\extension\filter\ex_filter.c" />
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_common.c" />
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_conv.c" />
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_dic.c" />
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_morpho.c" />
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_search.c" />
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_string.c" />
+    <ClCompile Include="src_bom\src_wfc\engine\wfc_sys.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="IWnnLanguage_ET.h" />
+    <ClInclude Include="IWnnLanguage_DA.h" />
+    <ClInclude Include="IWnnLanguage_EN_IN.h" />
+    <ClInclude Include="IWnnLanguage_EN_ME.h" />
+    <ClInclude Include="IWnnLanguage_FI.h" />
+    <ClInclude Include="build_option.h" />
+    <ClInclude Include="FontSet.h" />
+    <ClInclude Include="IWnnDirectInputDlg.h" />
+    <ClInclude Include="IWnnLanguage.h" />
+    <ClInclude Include="IWnnLanguage_TA.h" />
+    <ClInclude Include="IWnnLanguage__ten.h" />
+    <ClInclude Include="IWnnLanguage_AR.h" />
+    <ClInclude Include="IWnnLanguage_BN.h" />
+    <ClInclude Include="IWnnLanguage_CN.h" />
+    <ClInclude Include="IWnnLanguage_CN_Code.h" />
+    <ClInclude Include="IWnnLanguage_CN_Code_ten.h" />
+    <ClInclude Include="IWnnLanguage_CN_M_ten.h" />
+    <ClInclude Include="IWnnLanguage_CN_S_ten.h" />
+    <ClInclude Include="IWnnLanguage_CN_Stroke_ten.h" />
+    <ClInclude Include="IWnnLanguage_CN_Wubi.h" />
+    <ClInclude Include="IWnnLanguage_CS.h" />
+    <ClInclude Include="IWnnLanguage_DE.h" />
+    <ClInclude Include="IWnnLanguage_EN.h" />
+    <ClInclude Include="IWnnLanguage_ES.h" />
+    <ClInclude Include="IWnnLanguage_FR.h" />
+    <ClInclude Include="IWnnLanguage_GD.h" />
+    <ClInclude Include="IWnnLanguage_GD_Stroke_ten.h" />
+    <ClInclude Include="IWnnLanguage_GR.h" />
+    <ClInclude Include="IWnnLanguage_HE.h" />
+    <ClInclude Include="IWnnLanguage_HI.h" />
+    <ClInclude Include="IWnnLanguage_HK_Stroke_ten.h" />
+    <ClInclude Include="IWnnLanguage_HKCG.h" />
+    <ClInclude Include="IWnnLanguage_HKCG_FQ.h" />
+    <ClInclude Include="IWnnLanguage_HU.h" />
+    <ClInclude Include="IWnnLanguage_ID.h" />
+    <ClInclude Include="IWnnLanguage_IT.h" />
+    <ClInclude Include="IWnnLanguage_JP.h" />
+    <ClInclude Include="IWnnLanguage_JP_ten.h" />
+    <ClInclude Include="IWnnLanguage_KO.h" />
+    <ClInclude Include="IWnnLanguage_KO_ten.h" />
+    <ClInclude Include="IWnnLanguage_KO_initial.h" />
+    <ClInclude Include="IWnnLanguage_LT.h" />
+    <ClInclude Include="IWnnLanguage_LV.h" />
+    <ClInclude Include="IWnnLanguage_NL.h" />
+    <ClInclude Include="IWnnLanguage_NL_BE.h" />
+    <ClInclude Include="IWnnLanguage_NO.h" />
+    <ClInclude Include="IWnnLanguage_PL.h" />
+    <ClInclude Include="IWnnLanguage_PT.h" />
+    <ClInclude Include="IWnnLanguage_RU.h" />
+    <ClInclude Include="IWnnLanguage_S_ten.h" />
+    <ClInclude Include="IWnnLanguage_SV.h" />
+    <ClInclude Include="IWnnLanguage_SL.h" />
+    <ClInclude Include="IWnnLanguage_TR.h" />
+    <ClInclude Include="IWnnLanguage_TW.h" />
+    <ClInclude Include="IWnnLanguage_TW_M_ten.h" />
+    <ClInclude Include="IWnnLanguage_TW_S_ten.h" />
+    <ClInclude Include="IWnnLanguage_TWB.h" />
+    <ClInclude Include="IWnnLanguage_TWB_M_ten.h" />
+    <ClInclude Include="IWnnLanguage_TWB_S_ten.h" />
+    <ClInclude Include="IWnnLanguage_TWCG.h" />
+    <ClInclude Include="IWnnLanguage_TWCG_FQ.h" />
+    <ClInclude Include="IWnnLanguage_VI.h" />
+    <ClInclude Include="IWnnSample.h" />
+    <ClInclude Include="IWnnSampleDlg.h" />
+    <ClInclude Include="IWnnSampleToggleMgr.h" />
+    <ClInclude Include="IWnnSituationSetDlg.h" />
+    <ClInclude Include="IWnnToggleSetDlg.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="romkan.h" />
+    <ClInclude Include="StdAfx.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="IWnnSample.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bmp\background_10.bmp" />
+    <None Include="bmp\background_10A.bmp" />
+    <None Include="bmp\background_10S.bmp" />
+    <None Include="bmp\background_CN_10.bmp" />
+    <None Include="bmp\background_CN_10_STROKE.bmp" />
+    <None Include="bmp\background_CN_10_STROKEA.bmp" />
+    <None Include="bmp\background_CN_10_STROKES.bmp" />
+    <None Include="bmp\background_CN_10A.bmp" />
+    <None Include="bmp\background_CN_10S.bmp" />
+    <None Include="bmp\background_CN_full.bmp" />
+    <None Include="bmp\background_CN_fullA.bmp" />
+    <None Include="bmp\background_CN_fullS.bmp" />
+    <None Include="bmp\background_full.bmp" />
+    <None Include="bmp\background_fullA.bmp" />
+    <None Include="bmp\background_fullS.bmp" />
+    <None Include="bmp\background_JP_10.bmp" />
+    <None Include="bmp\background_JP_10A.bmp" />
+    <None Include="bmp\background_JP_10S.bmp" />
+    <None Include="bmp\background_JP_full.bmp" />
+    <None Include="bmp\background_JP_fullA.bmp" />
+    <None Include="bmp\background_JP_fullS.bmp" />
+    <None Include="bmp\background_KO_10.bmp" />
+    <None Include="bmp\background_KO_10A.bmp" />
+    <None Include="bmp\background_KO_10S.bmp" />
+    <None Include="bmp\background_KO_full.bmp" />
+    <None Include="bmp\background_KO_fullA.bmp" />
+    <None Include="bmp\background_KO_fullS.bmp" />
+    <None Include="bmp\background_RU_full.bmp" />
+    <None Include="bmp\background_RU_fullA.bmp" />
+    <None Include="bmp\background_RU_fullS.bmp" />
+    <None Include="bmp\bitmap11.bmp" />
+    <None Include="bmp\bitmap33.bmp" />
+    <None Include="bmp\bitmap34.bmp" />
+    <None Include="bmp\bitmap35.bmp" />
+    <None Include="bmp\bitmap37.bmp" />
+    <None Include="bmp\Demo1_CN.bmp" />
+    <None Include="bmp\Demo1_CN_A.bmp" />
+    <None Include="bmp\Demo1_CN_S.bmp" />
+    <None Include="bmp\Demo1_JP.bmp" />
+    <None Include="bmp\Demo1_JP_A.bmp" />
+    <None Include="bmp\Demo1_JP_S.bmp" />
+    <None Include="bmp\Demo2_AR.bmp" />
+    <None Include="bmp\Demo2_AR_A.bmp" />
+    <None Include="bmp\Demo2_AR_S.bmp" />
+    <None Include="bmp\Demo2_BG.bmp" />
+    <None Include="bmp\Demo2_BG_A.bmp" />
+    <None Include="bmp\Demo2_BG_S.bmp" />
+    <None Include="bmp\Demo2_BN_INSCRIPT.bmp" />
+    <None Include="bmp\Demo2_BN_INSCRIPT_A.bmp" />
+    <None Include="bmp\Demo2_BN_INSCRIPT_S.bmp" />
+    <None Include="bmp\Demo2_BN_QWERTY.bmp" />
+    <None Include="bmp\Demo2_BN_QWERTY_A.bmp" />
+    <None Include="bmp\Demo2_BN_QWERTY_S.bmp" />
+    <None Include="bmp\Demo2_CN.bmp" />
+    <None Include="bmp\Demo2_CN2.bmp" />
+    <None Include="bmp\Demo2_CN2_A.bmp" />
+    <None Include="bmp\Demo2_CN2_S.bmp" />
+    <None Include="bmp\Demo2_CN3.bmp" />
+    <None Include="bmp\Demo2_CN_A.bmp" />
+    <None Include="bmp\Demo2_CN_S.bmp" />
+    <None Include="bmp\Demo2_CS.bmp" />
+    <None Include="bmp\Demo2_CS_A.bmp" />
+    <None Include="bmp\Demo2_CS_S.bmp" />
+    <None Include="bmp\Demo2_DA.bmp" />
+    <None Include="bmp\Demo2_DA_A.bmp" />
+    <None Include="bmp\Demo2_DA_S.bmp" />
+    <None Include="bmp\Demo2_DE.bmp" />
+    <None Include="bmp\Demo2_DE_A.bmp" />
+    <None Include="bmp\Demo2_DE_S.bmp" />
+    <None Include="bmp\Demo2_EN.bmp" />
+    <None Include="bmp\Demo2_EN_A.bmp" />
+    <None Include="bmp\Demo2_EN_S.bmp" />
+    <None Include="bmp\Demo2_ES.bmp" />
+    <None Include="bmp\Demo2_ES_A.bmp" />
+    <None Include="bmp\Demo2_ES_MX.bmp" />
+    <None Include="bmp\Demo2_ES_MX_A.bmp" />
+    <None Include="bmp\Demo2_ES_MX_S.bmp" />
+    <None Include="bmp\Demo2_ES_S.bmp" />
+    <None Include="bmp\Demo2_ET.bmp" />
+    <None Include="bmp\Demo2_ET_A.bmp" />
+    <None Include="bmp\Demo2_ET_S.bmp" />
+    <None Include="bmp\Demo2_FI.bmp" />
+    <None Include="bmp\Demo2_FI_A.bmp" />
+    <None Include="bmp\Demo2_FI_S.bmp" />
+    <None Include="bmp\Demo2_FR.bmp" />
+    <None Include="bmp\Demo2_FR_A.bmp" />
+    <None Include="bmp\Demo2_FR_CA.bmp" />
+    <None Include="bmp\Demo2_FR_CA_A.bmp" />
+    <None Include="bmp\Demo2_FR_CA_S.bmp" />
+    <None Include="bmp\Demo2_FR_S.bmp" />
+    <None Include="bmp\Demo2_GR.bmp" />
+    <None Include="bmp\Demo2_GR_A.bmp" />
+    <None Include="bmp\Demo2_GR_S.bmp" />
+    <None Include="bmp\Demo2_HE.bmp" />
+    <None Include="bmp\Demo2_HE_A.bmp" />
+    <None Include="bmp\Demo2_HE_S.bmp" />
+    <None Include="bmp\Demo2_HI.bmp" />
+    <None Include="bmp\Demo2_HI_A.bmp" />
+    <None Include="bmp\Demo2_HI_S.bmp" />
+    <None Include="bmp\Demo2_HKCG.bmp" />
+    <None Include="bmp\Demo2_HR.bmp" />
+    <None Include="bmp\Demo2_HR_A.bmp" />
+    <None Include="bmp\Demo2_HR_S.bmp" />
+    <None Include="bmp\Demo2_HU.bmp" />
+    <None Include="bmp\Demo2_HU_A.bmp" />
+    <None Include="bmp\Demo2_HU_S.bmp" />
+    <None Include="bmp\Demo2_ID.bmp" />
+    <None Include="bmp\Demo2_ID_A.bmp" />
+    <None Include="bmp\Demo2_ID_S.bmp" />
+    <None Include="bmp\Demo2_IT.bmp" />
+    <None Include="bmp\Demo2_IT_A.bmp" />
+    <None Include="bmp\Demo2_IT_S.bmp" />
+    <None Include="bmp\Demo2_JP.bmp" />
+    <None Include="bmp\Demo2_JP_A.bmp" />
+    <None Include="bmp\Demo2_JP_S.bmp" />
+    <None Include="bmp\Demo2_KO.bmp" />
+    <None Include="bmp\Demo2_KO_A.bmp" />
+    <None Include="bmp\Demo2_KO_S.bmp" />
+    <None Include="bmp\Demo2_KO_ten.bmp" />
+    <None Include="bmp\Demo2_KO_ten_A.bmp" />
+    <None Include="bmp\Demo2_KO_ten_S.bmp" />
+    <None Include="bmp\Demo2_LT.bmp" />
+    <None Include="bmp\Demo2_LT_A.bmp" />
+    <None Include="bmp\Demo2_LT_S.bmp" />
+    <None Include="bmp\Demo2_LV.bmp" />
+    <None Include="bmp\Demo2_LV_A.bmp" />
+    <None Include="bmp\Demo2_LV_S.bmp" />
+    <None Include="bmp\Demo2_SL.bmp" />
+    <None Include="bmp\Demo2_SL_A.bmp" />
+    <None Include="bmp\Demo2_SL_S.bmp" />
+    <None Include="bmp\Demo2_MS.bmp" />
+    <None Include="bmp\Demo2_MS_A.bmp" />
+    <None Include="bmp\Demo2_MS_S.bmp" />
+    <None Include="bmp\Demo2_NL.bmp" />
+    <None Include="bmp\Demo2_NL_A.bmp" />
+    <None Include="bmp\Demo2_NL_BE.bmp" />
+    <None Include="bmp\Demo2_NL_BE_A.bmp" />
+    <None Include="bmp\Demo2_NL_BE_S.bmp" />
+    <None Include="bmp\Demo2_NL_S.bmp" />
+    <None Include="bmp\Demo2_NO.bmp" />
+    <None Include="bmp\Demo2_NO_A.bmp" />
+    <None Include="bmp\Demo2_NO_S.bmp" />
+    <None Include="bmp\Demo2_PL.bmp" />
+    <None Include="bmp\Demo2_PL_A.bmp" />
+    <None Include="bmp\Demo2_PL_S.bmp" />
+    <None Include="bmp\Demo2_PT.bmp" />
+    <None Include="bmp\Demo2_PT_A.bmp" />
+    <None Include="bmp\Demo2_PT_S.bmp" />
+    <None Include="bmp\Demo2_RO.bmp" />
+    <None Include="bmp\Demo2_RO_A.bmp" />
+    <None Include="bmp\Demo2_RO_S.bmp" />
+    <None Include="bmp\Demo2_RU.bmp" />
+    <None Include="bmp\Demo2_RU_A.bmp" />
+    <None Include="bmp\Demo2_RU_S.bmp" />
+    <None Include="bmp\Demo2_SK.bmp" />
+    <None Include="bmp\Demo2_SK_A.bmp" />
+    <None Include="bmp\Demo2_SK_S.bmp" />
+    <None Include="bmp\Demo2_SR_CYRILLIC.bmp" />
+    <None Include="bmp\Demo2_SR_CYRILLIC_A.bmp" />
+    <None Include="bmp\Demo2_SR_CYRILLIC_S.bmp" />
+    <None Include="bmp\Demo2_SR_LATIN.bmp" />
+    <None Include="bmp\Demo2_SR_LATIN_A.bmp" />
+    <None Include="bmp\Demo2_SR_LATIN_S.bmp" />
+    <None Include="bmp\Demo2_SV.bmp" />
+    <None Include="bmp\Demo2_SV_A.bmp" />
+    <None Include="bmp\Demo2_SV_S.bmp" />
+    <None Include="bmp\Demo2_TA.bmp" />
+    <None Include="bmp\Demo2_TA_A.bmp" />
+    <None Include="bmp\Demo2_TA_S.bmp" />
+    <None Include="bmp\Demo2_TH.bmp" />
+    <None Include="bmp\Demo2_TH_A.bmp" />
+    <None Include="bmp\Demo2_TH_S.bmp" />
+    <None Include="bmp\Demo2_TR.bmp" />
+    <None Include="bmp\Demo2_TR_A.bmp" />
+    <None Include="bmp\Demo2_TR_S.bmp" />
+    <None Include="bmp\Demo2_TWCG.bmp" />
+    <None Include="bmp\Demo2_UK.bmp" />
+    <None Include="bmp\Demo2_UK_A.bmp" />
+    <None Include="bmp\Demo2_UK_S.bmp" />
+    <None Include="bmp\Demo2_VI.bmp" />
+    <None Include="bmp\Demo2_VI_A.bmp" />
+    <None Include="bmp\Demo2_VI_S.bmp" />
+    <None Include="res\IWnnSample.ico" />
+    <None Include="res\IWnnSample.rc2" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="IWnnSample.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
